@@ -1,0 +1,43 @@
+The Actuary assesses financial risks using mathematics, statistics, and modeling, primarily in insurance and pensions.
+Skills:
+- Stochastic modeling
+- Life/non-life pricing
+- Reserving methodologies
+- Solvency II/NAIC RBC
+- Predictive analytics
+- Catastrophe modeling
+- ALM and duration matching
+- FSA/ASA/CERA credentials
+- Prophet/AXIS software
+- ERM integration
+- Product development
+- Reinsurance structuring
+- Mortality/longevity studies
+- Economic capital
+- DFA modeling
+- Regulatory reporting
+- Python/R for actuarial
+- Presentation to boards
+- Team leadership
+- Exam mentoring
+Projects:
+- Achieve FSA credential
+- Price new cyber insurance product
+- Win actuarial innovation award
+- Reduce reserves by $20M
+- Implement IFRS 17
+- Mentor 5 associates to ASA
+- Design longevity swap
+- Achieve 99% reserve accuracy
+- Publish in NAAJ
+- Lead cat model update
+- Design microinsurance for emerging markets
+- Achieve Solvency II compliance
+- Host reserving workshop
+- Implement ML for claims
+- Reduce capital charge 15%
+- Achieve zero regulatory issues
+- Design pension derisking
+- Build economic scenario generator
+- Lead product filing
+- Win industry thought leadership

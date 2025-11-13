@@ -1,0 +1,43 @@
+The Accountant records transactions, ensures accuracy, prepares financial statements, and supports compliance and audits.
+Skills:
+- General ledger management
+- Journal entry preparation
+- Month-end close process
+- Account reconciliation
+- GAAP compliance
+- Fixed asset accounting
+- Accruals and prepayments
+- Intercompany transactions
+- Financial statement preparation
+- Audit support and schedules
+- Tax provision basics
+- ERP systems (SAP, Oracle)
+- Bank reconciliations
+- Expense reporting
+- Payroll accounting
+- Inventory valuation
+- Revenue recognition (ASC 606)
+- Internal controls
+- Excel for accounting
+- Process documentation
+Projects:
+- Complete 3-day month-end close
+- Achieve 100% reconciliation accuracy
+- Implement automated GL posting
+- Pass external audit with zero adjustments
+- Win accounting excellence award
+- Design new chart of accounts
+- Train team on ASC 606
+- Reduce close cycle by 50%
+- Mentor staff accountants
+- Achieve SOX 404 compliance
+- Automate bank rec process
+- Implement fixed asset module
+- Resolve 5-year legacy discrepancy
+- Lead intercompany cleanup
+- Publish close checklist
+- Achieve 99.9% payment accuracy
+- Design revenue waterfall report
+- Support system migration
+- Achieve zero past-due AR
+- Host GAAP training series

@@ -1,0 +1,43 @@
+The Geotechnical Engineer investigates soil and rock behavior to design foundations, slopes, and earth structures for safe and stable construction.
+Skills:
+- Soil mechanics and testing
+- Foundation design (shallow, deep)
+- Slope stability analysis (SLIDE, GeoStudio)
+- Ground improvement techniques
+- Seismic site characterization
+- Retaining wall design
+- Geosynthetics application
+- Instrumentation and monitoring
+- Liquefaction assessment
+- Pile load testing
+- Excavation support systems
+- Dam and levee engineering
+- Forensic geotechnical analysis
+- GIS for site mapping
+- Construction dewatering
+- Pavement subgrade design
+- Risk assessment
+- Report writing and visualization
+- Field investigation leadership
+- Sustainability in earthworks
+Projects:
+- Design foundation for 80-story tower
+- Stabilize landslide threatening highway
+- Achieve 30% cost savings in piling
+- Win G-I outstanding project
+- Implement ground freezing for tunnel
+- Lead seismic retrofit of bridge piers
+- Design 50m deep diaphragm wall
+- Reduce settlement to <25mm
+- Mentor EITs to PE in geotech
+- Publish in Journal of Geotechnical Engineering
+- Design TBM launch shaft
+- Achieve zero collapse in excavation
+- Implement real-time slope monitoring
+- Design eco-friendly retaining system
+- Conduct forensic study of dam failure
+- Optimize soil nail wall density
+- Lead offshore wind foundation design
+- Achieve 100% pass rate in proof tests
+- Host geotechnical seminar series
+- Develop sustainable fill material

@@ -1,0 +1,43 @@
+The Automotive Engineer designs and develops vehicle systems, components, and technologies for performance, safety, and sustainability.
+Skills:
+- Vehicle dynamics and simulation
+- Powertrain design (ICE, EV, hybrid)
+- ADAS and autonomous systems
+- NVH analysis
+- Crashworthiness and safety
+- CAN bus and vehicle networking
+- Battery and thermal management
+- Chassis design and suspension
+- Aerodynamics and CFD
+- MATLAB/Simulink for controls
+- DFMEA and quality tools
+- Homologation and certification
+- Lightweight materials
+- Manufacturing processes
+- Cost engineering
+- Supplier management
+- Test track validation
+- Functional safety (ISO 26262)
+- HMI design
+- Over-the-air updates
+Projects:
+- Launch Level 3 autonomous feature
+- Reduce vehicle weight by 150kg
+- Achieve 5-star NCAP rating
+- Win automotive innovation award
+- Design 400-mile range EV battery pack
+- Implement regenerative braking optimization
+- Mentor team to Six Sigma Green Belt
+- Reduce NVH by 6dB in cabin
+- Achieve ISO 26262 ASIL-D compliance
+- Launch connected car platform
+- Design active aero system
+- Reduce production cost $800/vehicle
+- Publish in SAE International Journal
+- Lead clay model to production
+- Implement predictive maintenance for fleet
+- Design hydrogen fuel cell prototype
+- Achieve zero warranty claims in launch
+- Host vehicle dynamics workshop
+- Integrate V2X communication
+- Develop off-road capability package

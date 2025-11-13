@@ -1,0 +1,43 @@
+The Chemical Engineer designs and optimizes processes for transforming raw materials into valuable products in industries like pharmaceuticals, energy, and materials.
+Skills:
+- Process flow diagrams (PFDs)
+- Mass and energy balances
+- Aspen Plus/HYSYS simulation
+- Reactor design and kinetics
+- Distillation and separation processes
+- Heat exchanger design
+- Process safety management (PSM)
+- P&ID development
+- Scale-up from lab to production
+- HAZOP leadership
+- Six Sigma methodology
+- Polymer processing
+- Catalysis and surface science
+- Fluidization and particle technology
+- Process control (DCS, PLC)
+- Waste minimization
+- Bioprocess engineering
+- Technical economic analysis
+- Pilot plant operation
+- Regulatory compliance (EPA, FDA)
+Projects:
+- Design $100M petrochemical plant expansion
+- Achieve 98% yield in new catalytic process
+- Implement continuous manufacturing for API
+- Reduce wastewater by 70%
+- Win AIChE sustainability award
+- Scale-up biopharma process 1000x
+- Lead HAZOP for greenfield facility
+- Optimize distillation saving $2M/year
+- Develop carbon capture pilot
+- Mentor process engineers to PE
+- Achieve FDA validation for new line
+- Design microreactor for fine chemicals
+- Implement real-time process analytics
+- Reduce energy intensity 25%
+- Publish in Chemical Engineering Science
+- Design solvent recovery system
+- Lead debottlenecking project
+- Achieve zero process safety incidents
+- Develop novel membrane separation
+- Host process simulation workshop

@@ -1,0 +1,43 @@
+The Blockchain Developer builds decentralized applications, smart contracts, and blockchain infrastructure using cryptographic and distributed systems.
+Skills:
+- Solidity/Rust
+- Smart contract security
+- Ethereum/Polygon/Solana
+- Web3.js/ethers.js
+- IPFS/NFT standards
+- Consensus mechanisms
+- Tokenomics
+- DeFi protocols
+- Layer 2 solutions
+- Oracles (Chainlink)
+- Gas optimization
+- Testing (Hardhat/Foundry)
+- Security audits
+- Wallet integration
+- DAO governance
+- Cross-chain bridges
+- Zero-knowledge proofs
+- Documentation
+- Community engagement
+- Mentoring
+Projects:
+- Launch NFT marketplace with 10K users
+- Deploy audited smart contract
+- Achieve 100K transactions
+- Win blockchain hackathon
+- Implement DeFi lending protocol
+- Reduce gas fees 70%
+- Mentor blockchain devs
+- Achieve zero exploits
+- Design token economy
+- Launch DAO with $1M treasury
+- Host Solidity workshop
+- Implement ZK rollup
+- Achieve Etherscan verification
+- Publish security audit
+- Design cross-chain bridge
+- Achieve 99.9% uptime
+- Earn certified blockchain expert
+- Build enterprise consortium
+- Launch governance token
+- Contribute to open-source protocol

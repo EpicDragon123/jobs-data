@@ -1,0 +1,43 @@
+The Risk Manager identifies, assesses, and mitigates risks that could impact organizational objectives, ensuring compliance, resilience, and informed decision-making.
+Skills:
+- Risk identification and assessment
+- Risk register maintenance
+- Quantitative risk analysis
+- Qualitative risk scoring
+- Mitigation strategy design
+- Compliance monitoring
+- Insurance program management
+- Business continuity planning
+- Crisis simulation
+- Regulatory knowledge
+- Risk reporting
+- Control framework design
+- Audit coordination
+- Scenario analysis
+- Key risk indicators
+- Fraud detection
+- Vendor risk assessment
+- Cybersecurity basics
+- Training on risk awareness
+- Governance, risk, compliance (GRC)
+Projects:
+- Implement enterprise risk management framework
+- Reduce top 5 risks by 50%
+- Design business continuity plan
+- Achieve ISO 31000 alignment
+- Conduct risk workshop series
+- Automate risk reporting dashboard
+- Lead annual risk assessment
+- Mitigate supply chain disruption risk
+- Train 300 employees on risk
+- Reduce insurance premiums via controls
+- Simulate cyber attack response
+- Assess third-party vendor risks
+- Update risk appetite statement
+- Integrate risk into strategy process
+- Achieve zero major incidents
+- Win risk management award
+- Publish risk trends report
+- Mentor risk analysts
+- Embed risk in project gates
+- Align with COSO or ISO standards

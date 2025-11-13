@@ -1,0 +1,43 @@
+The IT Project Manager leads technology projects from initiation to delivery, managing scope, budget, risks, and stakeholders.
+Skills:
+- Agile/Waterfall
+- JIRA/Asana
+- Risk management
+- Budget tracking
+- Stakeholder communication
+- Scope control
+- Resource allocation
+- Status reporting
+- Change management
+- Vendor management
+- RAID logs
+- PMP/PRINCE2
+- Technical understanding
+- Conflict resolution
+- Metrics and KPIs
+- Lessons learned
+- Team leadership
+- Documentation
+- Presentation
+- Negotiation
+Projects:
+- Deliver $5M project on time
+- Achieve 100% scope compliance
+- Win PM of the year
+- Implement agile transformation
+- Reduce cost overrun to 0%
+- Mentor junior PMs
+- Achieve 95% stakeholder satisfaction
+- Launch project dashboard
+- Host steering committee
+- Achieve zero critical risks
+- Design RACI matrix
+- Lead post-implementation review
+- Achieve PMP certification
+- Implement earned value management
+- Design recovery plan
+- Achieve 6-month roadmap
+- Publish project playbook
+- Lead multi-vendor integration
+- Earn senior PM title
+- Build PMO framework

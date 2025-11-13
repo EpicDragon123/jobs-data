@@ -1,0 +1,43 @@
+The Systems Administrator maintains IT infrastructure, servers, and services to ensure reliability, performance, and security.
+Skills:
+- Linux/Windows admin
+- Active Directory
+- Virtualization (VMware)
+- Backup/recovery
+- Patch management
+- Scripting (PowerShell/Bash)
+- Monitoring (Nagios/Zabbix)
+- Hardware troubleshooting
+- DNS/DHCP
+- Storage management
+- High availability
+- Capacity planning
+- Documentation
+- Change management
+- Vendor coordination
+- Security hardening
+- Automation
+- On-call support
+- Disaster recovery
+- Compliance
+Projects:
+- Achieve 99.99% server uptime
+- Migrate 500 VMs to cloud
+- Implement automated patching
+- Win sysadmin excellence award
+- Design DR site
+- Reduce ticket resolution 50%
+- Mentor junior admins
+- Achieve zero data loss
+- Automate user provisioning
+- Implement monitoring alerts
+- Host infrastructure workshop
+- Achieve compliance audit
+- Design backup strategy
+- Reduce hardware cost 30%
+- Implement SSO
+- Publish runbooks
+- Lead server refresh
+- Achieve green data center
+- Earn RHCE certification
+- Build self-healing systems

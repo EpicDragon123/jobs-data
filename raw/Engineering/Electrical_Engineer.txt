@@ -1,0 +1,43 @@
+The Electrical Engineer designs, develops, and tests electrical systems, circuits, and components for power generation, control, and communication applications.
+Skills:
+- Circuit design and PCB layout
+- Power systems analysis
+- Embedded systems programming
+- Signal processing
+- Electromagnetic compatibility (EMC)
+- Control systems (PID, PLC)
+- Microcontroller selection (Arduino, STM32)
+- Altium/OrCAD proficiency
+- Renewable energy integration
+- Motor drives and inverters
+- FPGA/VHDL development
+- Safety standards (IEC, UL)
+- Test equipment (oscilloscope, multimeter)
+- RF and antenna design
+- Battery management systems
+- Lighting design and photometry
+- Grounding and surge protection
+- Technical documentation
+- Root cause failure analysis
+- Energy auditing
+Projects:
+- Design 99.99% uptime power supply for data center
+- Develop solar microgrid for rural community
+- Reduce EMI in medical device by 60dB
+- Launch IoT-enabled smart meter
+- Achieve UL certification for new product
+- Implement wireless charging station network
+- Optimize LED driver efficiency to 95%
+- Design EV fast-charging circuit
+- Win IEEE outstanding project award
+- Mentor team on PCB best practices
+- Retrofit building with smart lighting controls
+- Develop fault-tolerant control system
+- Integrate energy storage with grid
+- Reduce harmonic distortion below 3%
+- Simulate lightning protection system
+- Automate testing with LabVIEW
+- Design RF module for 5G application
+- Achieve 30% cost reduction in power electronics
+- Publish in IEEE Transactions
+- Lead electrical safety training program

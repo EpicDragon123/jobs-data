@@ -1,0 +1,43 @@
+The Business Analyst bridges business needs and technical solutions by gathering requirements, analyzing processes, and recommending improvements to enhance efficiency and outcomes.
+Skills:
+- Requirements elicitation and documentation
+- Process modeling (BPMN, UML)
+- Data analysis and visualization
+- Gap analysis
+- Use case and user story writing
+- Stakeholder interviews
+- SWOT and PESTLE analysis
+- Cost-benefit analysis
+- SQL and database querying
+- Excel modeling
+- Agile requirements management
+- Wireframing and prototyping
+- Change impact assessment
+- Feasibility studies
+- Testing and UAT coordination
+- Business case development
+- KPI definition
+- Root cause analysis
+- Facilitation skills
+- Technical translation for non-tech
+Projects:
+- Document requirements for new CRM system
+- Map end-to-end order-to-cash process
+- Reduce invoice errors by 60%
+- Design dashboard for executive reporting
+- Conduct 30 stakeholder interviews
+- Create data migration strategy
+- Improve report generation time by 80%
+- Automate manual spreadsheet process
+- Develop training materials for new system
+- Achieve 95% user adoption post-launch
+- Identify $2M in cost savings opportunities
+- Build interactive Tableau dashboards
+- Standardize requirements template
+- Lead JAD sessions for complex projects
+- Perform competitive feature analysis
+- Create API integration specifications
+- Reduce process cycle time by 40%
+- Implement robotic process automation
+- Win BA of the year award
+- Mentor junior analysts

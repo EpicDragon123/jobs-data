@@ -1,0 +1,45 @@
+Dentists diagnose and treat oral health issues, perform procedures, and promote preventive care for teeth and gums.
+Skills:
+
+* Dental anatomy and pathology
+* Restorative procedures (fillings, crowns)
+* Oral surgery (extractions)
+* Endodontics (root canals)
+* Prosthodontics (dentures, implants)
+* Periodontics and scaling
+* Radiography interpretation
+* Local anesthesia administration
+* Patient anxiety management
+* Infection control and sterilization
+* Practice management and billing
+* Cosmetic dentistry (veneers, whitening)
+* Pediatric dentistry techniques
+* Orthodontic basics
+* EHR and digital impressions
+* Research in materials
+* Team leadership
+* Community fluoride programs
+* Emergency dental care
+* Ethical practice
+Projects:
+
+* Open a mobile dental clinic for underserved areas
+* Implement digital smile design software
+* Publish on implant success rates
+* Develop a teledentistry consultation service
+* Mentor associates in advanced procedures
+* Create oral cancer screening protocols
+* Launch a school-based sealant program
+* Optimize practice with AI scheduling
+* Host CE courses on esthetic dentistry
+* Advocate for water fluoridation
+* Build a CAD/CAM in-house lab
+* Analyze patient retention strategies
+* Pursue specialty in orthodontics
+* Integrate laser dentistry
+* Reduce no-show with reminder tech
+* Collaborate on craniofacial research
+* Advance to multi-site owner
+* Community smile makeover contests
+* Improve sterilization workflows
+* Personal branding via social media

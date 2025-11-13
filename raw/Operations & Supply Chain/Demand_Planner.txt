@@ -1,0 +1,43 @@
+The Demand Planner forecasts customer demand, collaborates on S&OP, and drives accuracy to balance supply and minimize stockouts or excess.
+Skills:
+- Statistical forecasting
+- Demand sensing
+- S&OP participation
+- Forecast accuracy metrics
+- ERP/APO proficiency
+- New product introduction
+- Promotion planning
+- Seasonality modeling
+- Collaborative planning
+- Bias analysis
+- Scenario planning
+- Data cleansing
+- Stakeholder management
+- Excel/Python modeling
+- Consensus building
+- Life cycle management
+- Exception management
+- Continuous improvement
+- Reporting
+- Training
+Projects:
+- Achieve 90% forecast accuracy
+- Reduce bias to <5%
+- Implement demand sensing tool
+- Win planning award
+- Launch NPI forecast process
+- Reduce excess 50%
+- Mentor junior planners
+- Achieve 100% S&OP adherence
+- Design promotion impact model
+- Host collaborative planning meetings
+- Achieve zero stockouts in launch
+- Publish forecast playbook
+- Earn IBF certification
+- Implement ML forecasting
+- Reduce safety stock 30%
+- Design life cycle curves
+- Achieve 85% new product accuracy
+- Build consensus dashboard
+- Lead demand review
+- Optimize statistical parameters

@@ -1,0 +1,45 @@
+Compliance Analysts monitor adherence, conduct audits, analyze data, and report on regulatory compliance within organizations.
+Skills:
+
+* Regulation tracking
+* Audit execution
+* Data analysis
+* Report writing
+* Testing controls
+* Issue tracking
+* Training support
+* Metrics development
+* Software (MetricStream)
+* Risk identification
+* Policy review
+* Vendor assessments
+* Investigation support
+* Dashboard creation
+* Certification (CCA)
+* AI monitoring
+* Communication
+* Detail orientation
+* Team support
+* Continuous learning
+Projects:
+
+* Automate compliance checks
+* Publish audit findings summary
+* Build risk heatmap
+* Mentor junior analysts
+* Develop testing protocol
+* Host compliance brownbag
+* Advocate for tools
+* Create policy map
+* Analyze violation trends
+* Pursue advanced cert
+* Integrate anomaly detection
+* Collaborate on exams
+* Reduce findings
+* Advance to senior analyst
+* Launch compliance tips
+* Research reg changes
+* Improve reporting
+* Personal dashboard portfolio
+* Industry webinars
+* Process optimization

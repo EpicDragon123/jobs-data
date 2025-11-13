@@ -1,0 +1,43 @@
+The Lean Manufacturing Engineer eliminates waste, improves flow, and implements pull systems to create value with minimal resources.
+Skills:
+- Value stream mapping
+- 5S implementation
+- SMED
+- Kanban design
+- TPM
+- Jidoka
+- Visual management
+- Standard work
+- Cellular manufacturing
+- Poka-yoke
+- Kaizen events
+- OEE improvement
+- Line balancing
+- Material flow
+- Problem solving
+- Training
+- Data collection
+- Layout design
+- Sustainability
+- Team facilitation
+Projects:
+- Reduce changeover 75%
+- Implement 20 kanban loops
+- Achieve 85% OEE
+- Win lean engineer award
+- Design U-shaped cell
+- Eliminate 50% waste
+- Mentor lean coordinators
+- Achieve flow in assembly
+- Launch TPM program
+- Host SMED workshop
+- Achieve zero missed pulls
+- Publish lean playbook
+- Earn Lean Bronze certification
+- Implement andon system
+- Reduce WIP 70%
+- Design supermarket
+- Achieve one-piece flow
+- Build lean culture
+- Lead value stream redesign
+- Optimize takt time

@@ -1,0 +1,45 @@
+Privacy Officers develop and enforce data protection policies, ensure compliance with privacy laws, and respond to breaches.
+Skills:
+
+* GDPR/CCPA expertise
+* Privacy impact assessments
+* Data mapping and flows
+* Incident response
+* Vendor privacy contracts
+* Training and awareness
+* Policy drafting
+* Audit and monitoring
+* DPO responsibilities
+* Cross-border transfers
+* Consent management
+* Privacy by design
+* Records of processing
+* Certification (CIPP)
+* AI privacy risks
+* Board reporting
+* Stakeholder engagement
+* Breach notification
+* Technology solutions
+* Continuous compliance
+Projects:
+
+* Roll out global privacy program
+* Publish privacy maturity model
+* Implement consent platform
+* Lead breach simulation
+* Mentor privacy analysts
+* Create DPIA template
+* Host privacy day
+* Advocate for privacy laws
+* Build data inventory
+* Analyze compliance gaps
+* Pursue CIPP/E
+* AI ethics framework
+* Collaborate on audits
+* Reduce data incidents
+* Advance to CPO
+* Tele-privacy training
+* Research biometric privacy
+* Improve vendor DPAs
+* Personal privacy blog
+* Industry privacy coalition

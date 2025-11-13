@@ -1,0 +1,43 @@
+The AI Engineer develops artificial intelligence solutions integrating ML, NLP, vision, and reasoning to solve complex problems.
+Skills:
+- Generative AI
+- Prompt engineering
+- RAG architectures
+- LLM fine-tuning
+- Vector databases
+- Agent frameworks
+- Multimodal AI
+- AI safety
+- Evaluation frameworks
+- Scalable inference
+- Cost optimization
+- Ethical AI
+- MLOps for GenAI
+- Data synthesis
+- Human-in-loop
+- API design
+- System integration
+- Research translation
+- Prototyping
+- Collaboration
+Projects:
+- Launch AI chatbot with 90% resolution
+- Build RAG system for enterprise docs
+- Achieve 50% automation via agents
+- Win AI innovation award
+- Fine-tune LLM for domain
+- Implement guardrails framework
+- Mentor AI engineers
+- Design multimodal search
+- Reduce token cost 60%
+- Host AI ethics workshop
+- Launch internal AI copilot
+- Achieve 100K daily users
+- Publish AI system paper
+- Implement evaluation benchmark
+- Design synthetic data pipeline
+- Achieve GDPR for AI
+- Lead AI product launch
+- Earn principal AI engineer
+- Build voice AI assistant
+- Implement responsible AI policy

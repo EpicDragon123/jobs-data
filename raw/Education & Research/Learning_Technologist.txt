@@ -1,0 +1,43 @@
+The Learning Technologist integrates technology into teaching and learning, supports faculty and students, and evaluates tools to enhance educational outcomes.
+Skills:
+- EdTech tool evaluation
+- LMS administration
+- Faculty training and support
+- Accessibility compliance
+- Learning analytics
+- Multimedia integration
+- Virtual classroom management
+- Mobile learning strategies
+- AI in education
+- Data privacy (FERPA)
+- VR/AR implementation
+- Open educational resources
+- Helpdesk for learning tech
+- Pilot program management
+- Integration with SIS
+- Digital badge systems
+- Gamification platforms
+- Cloud-based collaboration
+- User experience testing
+- Trend forecasting in edtech
+Projects:
+- Implement campus-wide LMS migration
+- Train 1000 users on new platform
+- Achieve 95% uptime for tools
+- Launch digital accessibility initiative
+- Develop 20 tech-enhanced courses
+- Reduce support tickets by 50%
+- Integrate AI tutoring system
+- Win edtech innovation award
+- Create faculty tech sandbox
+- Implement VR lab for 5 departments
+- Automate grade sync process
+- Launch mobile learning app
+- Achieve 90% digital resource use
+- Host edtech showcase
+- Publish tool adoption study
+- Mentor instructional tech team
+- Integrate xAPI for analytics
+- Develop emergency remote plan
+- Achieve WCAG 2.1 compliance
+- Partner with edtech startup

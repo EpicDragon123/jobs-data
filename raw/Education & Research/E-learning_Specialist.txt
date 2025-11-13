@@ -1,0 +1,43 @@
+The E-learning Specialist designs, develops, and supports online courses and digital learning experiences, ensuring quality, accessibility, and engagement.
+Skills:
+- Course authoring (Articulate, etc.)
+- LMS configuration
+- Video production and editing
+- SCORM/xAPI standards
+- Mobile-responsive design
+- Assessment creation
+- Accessibility remediation
+- Learning analytics
+- Virtual classroom facilitation
+- Content migration
+- HTML/CSS for learning
+- Gamification design
+- Social learning integration
+- Quality assurance testing
+- User support
+- Faculty onboarding
+- Trend analysis in e-learning
+- Data privacy compliance
+- Blended course design
+- Certification pathways
+Projects:
+- Develop 20-hour online certificate
+- Achieve 85% completion rate
+- Launch 50 e-learning modules
+- Reduce load time by 60%
+- Win e-learning design award
+- Implement adaptive pathways
+- Train 200 instructors online
+- Achieve 508 compliance
+- Integrate badging system
+- Host virtual learning fair
+- Automate certificate issuance
+- Develop VR training module
+- Achieve 4.7/5 course rating
+- Migrate 100 courses to new LMS
+- Create mobile app companion
+- Publish e-learning playbook
+- Mentor content developers
+- Implement AI chat support
+- Launch microcredential stack
+- Achieve 10,000 enrollments

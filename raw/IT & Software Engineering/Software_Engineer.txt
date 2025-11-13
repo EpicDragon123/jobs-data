@@ -1,0 +1,43 @@
+The Software Engineer designs, develops, tests, and maintains software applications using programming languages, frameworks, and best practices to solve business problems.
+Skills:
+- Object-oriented programming
+- Algorithms and data structures
+- Version control (Git)
+- API design (REST/GraphQL)
+- Unit and integration testing
+- Code reviews and refactoring
+- Agile/Scrum methodologies
+- Debugging and profiling
+- Design patterns
+- CI/CD pipelines
+- Technical documentation
+- Performance optimization
+- Secure coding practices
+- Cross-functional collaboration
+- Cloud platforms (AWS/Azure/GCP)
+- Containerization (Docker)
+- Microservices architecture
+- Problem-solving
+- Mentoring junior developers
+- System design interviews
+Projects:
+- Build scalable microservices handling 10M RPM
+- Reduce API latency by 70%
+- Achieve 99.9% test coverage
+- Lead migration to serverless architecture
+- Win internal hackathon
+- Mentor 3 interns to full-time
+- Implement feature flags system
+- Achieve zero-downtime deployment
+- Design rate-limiting middleware
+- Publish open-source library
+- Reduce technical debt by 40%
+- Achieve 100% CI/CD adoption
+- Lead system design for new product
+- Implement observability stack
+- Achieve SOC 2 compliance
+- Host brown-bag tech talk series
+- Automate onboarding workflow
+- Achieve 6-month roadmap delivery
+- Design caching strategy saving $50K
+- Earn promotion to senior engineer

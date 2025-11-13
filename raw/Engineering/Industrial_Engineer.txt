@@ -1,0 +1,43 @@
+The Industrial Engineer optimizes complex processes, systems, and organizations to improve productivity, quality, and efficiency in manufacturing and service industries.
+Skills:
+- Lean manufacturing and Six Sigma
+- Simulation modeling (Arena, FlexSim)
+- Facility layout design
+- Time and motion studies
+- Ergonomics and human factors
+- Supply chain optimization
+- Statistical process control
+- Value stream mapping
+- Kaizen and continuous improvement
+- Operations research
+- Project management (PMP)
+- Data analytics and visualization
+- Automation and robotics integration
+- Inventory management
+- Quality management systems
+- Cost analysis and reduction
+- Work measurement
+- Capacity planning
+- Sustainability in operations
+- Change management
+Projects:
+- Reduce production lead time by 50%
+- Implement factory digital twin
+- Achieve 99.5% OEE in assembly line
+- Design $30M greenfield facility layout
+- Win IISE outstanding project award
+- Eliminate $1.5M in annual waste
+- Lead 5S implementation across 3 plants
+- Optimize warehouse picking by 40%
+- Mentor Black Belts to certification
+- Implement predictive quality system
+- Achieve zero lost-time injuries
+- Design flexible manufacturing cell
+- Reduce changeover time to <10 minutes
+- Publish in IISE Transactions
+- Automate material handling with AGVs
+- Conduct global benchmarking study
+- Achieve ISO 55001 asset management
+- Lead ERP implementation for operations
+- Develop standard work documentation
+- Host Lean leadership summit

@@ -1,0 +1,43 @@
+The Biomedical Engineer applies engineering principles to healthcare, designing medical devices, diagnostics, and therapies to improve patient outcomes.
+Skills:
+- Medical device design (ISO 13485)
+- Biomechanics and biomaterials
+- Signal processing for biosignals
+- FDA regulatory pathways
+- Clinical trial support
+- CAD for medical applications
+- Tissue engineering
+- Imaging systems (MRI, ultrasound)
+- Wearable sensors
+- LabVIEW for data acquisition
+- Risk management (ISO 14971)
+- Sterilization and packaging
+- Human factors engineering
+- Bioinformatics basics
+- 3D printing for prosthetics
+- Rehabilitation engineering
+- Patent development in medtech
+- Grant writing
+- Cross-functional team leadership
+- Ethical design considerations
+Projects:
+- Launch Class II implantable device
+- Achieve FDA 510(k) clearance in 6 months
+- Design prosthetic with 95% user satisfaction
+- Win BMES design award
+- Develop AI diagnostic algorithm
+- Reduce hospital-acquired infections 40%
+- Implement telemedicine platform
+- Mentor team to regulatory submission
+- Publish in Nature Biomedical Engineering
+- Design low-cost ventilator for global health
+- Achieve 99% reliability in insulin pump
+- Lead human factors usability study
+- Develop organ-on-chip model
+- Secure $5M NIH grant
+- Design smart bandage with sensors
+- Achieve CE marking for EU market
+- Host bioengineering symposium
+- Integrate neural interface prototype
+- Reduce surgical tool cost 50%
+- Train clinicians on new technology

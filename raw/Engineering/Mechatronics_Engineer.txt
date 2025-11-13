@@ -1,0 +1,43 @@
+The Mechatronics Engineer integrates mechanical, electrical, and control systems to create intelligent automated products and processes.
+Skills:
+- PLC programming (Siemens, Allen-Bradley)
+- Embedded C and real-time systems
+- Sensor and actuator selection
+- Control theory (PID, state-space)
+- Mechanical design integration
+- HMI/SCADA development
+- Motion control systems
+- PCB design and fabrication
+- System integration testing
+- Arduino/Raspberry Pi prototyping
+- Hydraulic/pneumatic systems
+- Vibration analysis
+- Safety PLCs and risk assessment
+- Industrial networking (EtherCAT, Profinet)
+- MATLAB/Simulink control design
+- DFM for mechatronic systems
+- Vision systems integration
+- Wireless control systems
+- Reliability testing
+- Technical documentation
+Projects:
+- Design automated assembly line with 6 axes
+- Achieve 0.1mm precision in pick-and-place
+- Implement predictive maintenance on CNC
+- Win automation innovation award
+- Reduce downtime 80% with smart sensors
+- Develop haptic feedback device
+- Mentor mechatronics apprentices
+- Integrate force-torque control in robotics
+- Design self-calibrating measurement system
+- Achieve SIL 3 safety certification
+- Launch IoT-enabled conveyor system
+- Publish in Mechatronics Journal
+- Retrofit legacy machine with modern controls
+- Design wearable exoskeleton joint
+- Achieve 50% energy savings in actuator
+- Lead cross-functional prototype build
+- Implement digital twin for machine
+- Host PLC programming bootcamp
+- Develop autonomous guided vehicle
+- Achieve zero defects in first article

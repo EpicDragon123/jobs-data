@@ -1,0 +1,43 @@
+The Program Manager oversees a group of related projects, aligning them with organizational goals, managing interdependencies, and ensuring overall program success and benefits realization.
+Skills:
+- Program governance and structure
+- Inter-project dependency management
+- Benefits realization tracking
+- Resource allocation across projects
+- Risk aggregation and escalation
+- Stakeholder alignment
+- Budget oversight for program
+- Change impact assessment
+- Roadmap integration
+- Portfolio prioritization
+- Program communication plan
+- Vendor coordination at scale
+- Metrics and dashboard design
+- Issue resolution across teams
+- Agile at scale (SAFe, LeSS)
+- Lessons learned consolidation
+- Phase gate reviews
+- Business case updates
+- Team capacity planning
+- Executive reporting
+Projects:
+- Lead digital transformation program (10+ projects)
+- Coordinate global ERP rollout across 15 sites
+- Manage new product introduction program
+- Oversee merger integration program
+- Deliver cost savings program of $50M
+- Implement customer experience program
+- Launch sustainability initiative portfolio
+- Coordinate AI adoption across departments
+- Manage infrastructure upgrade program
+- Achieve program ROI of 300%
+- Standardize program management office
+- Train PMs on program methodologies
+- Automate program status reporting
+- Resolve cross-project resource conflicts
+- Close program with full benefits captured
+- Win internal program excellence award
+- Publish program case study
+- Mentor senior project managers
+- Implement program risk framework
+- Align program with enterprise architecture

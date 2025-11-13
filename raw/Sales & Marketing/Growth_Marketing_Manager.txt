@@ -1,0 +1,43 @@
+The Growth Marketing Manager runs experiments, optimizes funnels, and scales acquisition channels to accelerate user and revenue growth.
+Skills:
+- Growth hacking
+- Funnel optimization
+- Experiment design
+- SQL for marketing
+- Cohort analysis
+- LTV/CAC modeling
+- Viral loops
+- Referral programs
+- Onboarding flows
+- Retention strategies
+- Automation workflows
+- Personalization
+- Predictive analytics
+- Cross-team collaboration
+- Rapid testing
+- KPI ownership
+- Budget allocation
+- Reporting
+- Tool stack
+- North Star metric
+Projects:
+- Grow MAU 300%
+- Achieve 50% LTV increase
+- Launch 100 experiments
+- Win growth award
+- Design referral engine
+- Reduce CAC 40%
+- Mentor growth team
+- Achieve 90% onboarding completion
+- Implement predictive churn
+- Host growth summit
+- Achieve 10x viral coefficient
+- Publish growth playbook
+- Earn growth certification
+- Implement personalization at scale
+- Design flywheel model
+- Achieve 70% retention
+- Build growth dashboard
+- Lead cross-functional sprint
+- Achieve 500% ROI
+- Earn Head of Growth

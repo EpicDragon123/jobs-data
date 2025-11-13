@@ -1,0 +1,43 @@
+The Process Engineer develops and optimizes industrial processes to improve safety, quality, yield, and cost-effectiveness in manufacturing operations.
+Skills:
+- P&ID development and review
+- Process simulation (Aspen, ChemCAD)
+- Equipment sizing and selection
+- Batch vs continuous operations
+- Process control strategy
+- Debottlenecking analysis
+- Utility systems design
+- Startup and commissioning
+- PSM and PHA facilitation
+- Mass and energy balances
+- Pipe stress analysis
+- Relief device sizing
+- Process optimization
+- Root cause analysis
+- GMP for pharma processes
+- Technical transfer
+- Scale-up methodology
+- Data reconciliation
+- Energy integration (pinch analysis)
+- Documentation (URS, SOPs)
+Projects:
+- Increase plant capacity by 40%
+- Achieve 99% product purity
+- Reduce batch cycle time 50%
+- Win company process excellence award
+- Implement advanced process control
+- Lead successful startup of new unit
+- Optimize heat exchanger network
+- Achieve zero process safety incidents
+- Mentor process engineers to charter
+- Publish in Chemical Engineering Progress
+- Design clean-in-place system
+- Reduce utility costs $800K/year
+- Implement real-time release testing
+- Conduct process capability study
+- Achieve GMP validation
+- Lead technology transfer to new site
+- Design emergency shutdown logic
+- Implement statistical process monitoring
+- Host process safety workshop
+- Achieve 6-sigma process capability

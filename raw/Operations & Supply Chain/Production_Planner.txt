@@ -1,0 +1,43 @@
+The Production Planner schedules manufacturing operations, balances capacity, and coordinates materials to meet demand on time and in full.
+Skills:
+- MPS/MRP
+- Capacity planning
+- Shop floor control
+- Finite scheduling
+- ERP planning modules
+- Bottleneck management
+- Changeover optimization
+- Kanban/pull systems
+- Line balancing
+- Material availability
+- OTIF tracking
+- Scenario analysis
+- Cross-functional coordination
+- Data accuracy
+- Problem solving
+- Continuous improvement
+- Reporting
+- Team collaboration
+- SOP development
+- Training
+Projects:
+- Achieve 98% schedule adherence
+- Reduce WIP 40%
+- Implement finite scheduling tool
+- Win planning excellence
+- Design mixed-model line
+- Reduce changeover 70%
+- Mentor planners
+- Achieve 100% material coverage
+- Launch pull system
+- Balance 5 production lines
+- Reduce backlog to zero
+- Host scheduling training
+- Achieve 95% OTIF internal
+- Design capacity model
+- Publish planning guide
+- Earn CPIM certification
+- Implement APS software
+- Achieve 6-week frozen horizon
+- Optimize batch sizes
+- Lead daily production meeting

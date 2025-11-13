@@ -1,0 +1,43 @@
+UX/UI Designers create intuitive, user-friendly interfaces for apps, websites, and products, focusing on research, wireframing, prototyping, and visual design.
+Skills:
+- Figma, Sketch, Adobe XD
+- User research and interviews
+- Wireframing and prototyping
+- Usability testing
+- Information architecture
+- Interaction design
+- Visual design and branding
+- Accessibility standards
+- HTML/CSS basics
+- Design systems
+- Analytics interpretation
+- A/B testing
+- Mobile-first design
+- Collaboration with devs
+- Presentation skills
+- Feedback incorporation
+- Trend UI patterns
+- Motion for UI
+- Portfolio case studies
+- Empathy mapping
+Projects:
+- Redesign a mobile app UX
+- Create a SaaS dashboard
+- Prototype e-commerce site
+- Conduct user testing sessions
+- Build design system library
+- Design accessible interfaces
+- Collaborate on VR UI
+- Enter UX awards (e.g., Awwwards)
+- Freelance for startups
+- Teach UX workshops
+- Experiment with voice UI
+- Dark mode implementations
+- Micro-interactions library
+- Enterprise software UI
+- Gamified user experiences
+- Launch personal app
+- Win Red Dot design
+- Advance to product designer
+- Research publications
+- Mentor junior designers

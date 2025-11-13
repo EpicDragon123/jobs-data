@@ -1,0 +1,43 @@
+Game Artists create 2D/3D assets, environments, characters, and UI for video games, ensuring artistic style fits gameplay and technical constraints.
+Skills:
+- Unity or Unreal Engine art
+- Substance Painter/Designer
+- ZBrush sculpting
+- Low-poly modeling
+- PBR texturing
+- Concept to asset pipeline
+- Animation integration
+- Lighting in engines
+- Optimization for performance
+- UI/UX for games
+- Version control (Perforce)
+- Collaboration with programmers
+- Style guides
+- Particle effects
+- Shader basics
+- VR/AR game art
+- Portfolio in ArtStation
+- Feedback from playtests
+- Trend in game aesthetics
+- Personal game jams
+Projects:
+- Asset pack for a game level
+- Character design and model
+- Environment art for open world
+- UI HUD for FPS
+- Optimize mobile game assets
+- Indie game full art
+- Mod for existing games
+- Enter game art contests
+- Freelance for devs
+- Teach game art courses
+- Procedural art generation
+- Stylized vs realistic styles
+- Animated game props
+- Lighting mood scenes
+- Build personal game prototype
+- Win IGDA awards
+- Advance to art director in games
+- VR world building
+- Narrative environmental storytelling
+- Collaborate on esports graphics

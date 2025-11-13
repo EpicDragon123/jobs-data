@@ -1,0 +1,43 @@
+The Manufacturing Engineer designs, implements, and improves production processes to ensure quality, efficiency, and safety in making products.
+Skills:
+- Process planning and routing
+- CNC programming and machining
+- Lean manufacturing implementation
+- PFMEA and control plans
+- GD&T and metrology
+- Automation and robotics
+- Fixture and tooling design
+- Capacity and line balancing
+- OEE improvement
+- SPC and quality control
+- ERP/MES systems
+- Root cause analysis (8D)
+- New product introduction (NPI)
+- Cost reduction initiatives
+- Supplier quality management
+- Safety and ergonomics
+- Poke-yoke design
+- Digital manufacturing
+- Sustainability in production
+- Technical training
+Projects:
+- Launch new assembly line in 9 months
+- Achieve 98% first-pass yield
+- Reduce scrap by $1.2M annually
+- Implement automated vision inspection
+- Win manufacturing excellence award
+- Design flexible manufacturing cell
+- Achieve 85% OEE on bottleneck process
+- Lead Kaizen event saving 200 hours/week
+- Mentor engineers to Lean certification
+- Implement digital work instructions
+- Reduce changeover to 5 minutes SMED
+- Achieve IATF 16949 certification
+- Publish in Journal of Manufacturing Systems
+- Design 3D-printed production tooling
+- Implement predictive quality analytics
+- Achieve zero safety incidents
+- Host global best practice sharing
+- Reduce energy use 30% in plant
+- Automate material replenishment
+- Lead supplier development program

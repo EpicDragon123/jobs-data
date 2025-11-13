@@ -1,0 +1,43 @@
+The Treasury Analyst manages cash, liquidity, banking relationships, and financial risks to ensure operational funding and efficiency.
+Skills:
+- Cash flow forecasting
+- Bank account management
+- Liquidity stress testing
+- FX and interest rate hedging
+- Debt compliance
+- Payment factory design
+- Treasury workstation (Kyriba, GTreasury)
+- Covenant tracking
+- Intercompany netting
+- Bank fee analysis
+- Investment of surplus cash
+- ACH/wire processing
+- KYC and onboarding
+- Policy writing
+- Counterparty risk
+- Excel modeling
+- Process automation
+- Stakeholder management
+- Regulatory reporting
+- Crisis liquidity planning
+Projects:
+- Implement treasury management system
+- Achieve 100% forecast accuracy
+- Reduce bank fees $500K
+- Win treasury analyst award
+- Design global cash pool
+- Automate daily cash report
+- Achieve 13-week cash model
+- Mentor junior analysts
+- Implement FX hedging program
+- Achieve zero payment errors
+- Design notional pooling
+- Reduce idle cash 80%
+- Host bank RFP process
+- Achieve TMS go-live
+- Design covenant dashboard
+- Implement SWIFT integration
+- Achieve ISO 27001 for treasury
+- Lead liquidity contingency test
+- Publish cash management guide
+- Achieve 99.9% uptime

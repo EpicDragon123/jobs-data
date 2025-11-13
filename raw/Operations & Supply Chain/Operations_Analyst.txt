@@ -1,0 +1,43 @@
+The Operations Analyst examines processes, identifies inefficiencies, and provides actionable insights to improve operational performance.
+Skills:
+- Process mapping
+- Time studies
+- Data analysis
+- OEE tracking
+- Bottleneck identification
+- Capacity modeling
+- Lean tools
+- Simulation software
+- KPI design
+- Root cause analysis
+- Cost analysis
+- Reporting
+- ERP data extraction
+- Continuous improvement
+- Stakeholder interviews
+- Presentation
+- Change support
+- Documentation
+- Training
+- Project support
+Projects:
+- Increase throughput 25%
+- Reduce waste 40%
+- Implement digital OEE tracking
+- Win operations analyst award
+- Design value stream map
+- Identify $2M savings
+- Mentor process engineers
+- Automate performance reports
+- Launch bottleneck dashboard
+- Host improvement workshop
+- Achieve 100% SOP adherence
+- Publish process library
+- Earn Lean certification
+- Simulate line expansion
+- Reduce labor variance 60%
+- Design standard work
+- Achieve zero overdue actions
+- Build capacity planner
+- Lead Kaizen analytics
+- Optimize shift patterns

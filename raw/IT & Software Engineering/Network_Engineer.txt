@@ -1,0 +1,43 @@
+The Network Engineer designs, implements, and maintains network infrastructure for connectivity, performance, and security.
+Skills:
+- Cisco/Juniper routing
+- BGP/OSPF
+- VLANs and switching
+- Firewall (Palo Alto)
+- SD-WAN
+- VPN technologies
+- Network monitoring
+- QoS implementation
+- Wireless networks
+- Load balancing
+- IPv4/IPv6
+- Network automation
+- Capacity planning
+- Troubleshooting
+- Documentation
+- Security protocols
+- Cloud networking
+- VoIP
+- Compliance
+- Vendor management
+Projects:
+- Design multi-site SD-WAN
+- Achieve 99.999% network uptime
+- Implement zero-trust network
+- Win network engineer award
+- Migrate to IPv6
+- Reduce latency 60%
+- Mentor network team
+- Achieve PCI compliance
+- Automate config backups
+- Design disaster recovery
+- Host network training
+- Implement WiFi 6 campus
+- Reduce MTTR to <5 min
+- Publish network diagrams
+- Design 400G backbone
+- Achieve cost savings $200K
+- Lead vendor RFP
+- Implement network segmentation
+- Earn CCIE certification
+- Build network observability

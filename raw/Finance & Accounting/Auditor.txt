@@ -1,0 +1,43 @@
+The Auditor examines financial records, assesses controls, ensures compliance, and provides assurance on financial statement accuracy.
+Skills:
+- Risk-based audit planning
+- GAAS and PCAOB standards
+- Internal control testing
+- Substantive testing
+- Audit documentation
+- Sampling methodology
+- Fraud risk assessment
+- Data analytics (ACL, IDEA)
+- SOX 404 testing
+- Interview techniques
+- Report writing
+- Client management
+- Regulatory knowledge
+- IT general controls
+- Journal entry testing
+- Variance analysis
+- Confirmation procedures
+- Going concern evaluation
+- Team supervision
+- CPE maintenance
+Projects:
+- Complete SOX program under budget
+- Identify $2M control gap
+- Achieve clean audit opinion
+- Win audit innovation award
+- Implement continuous auditing
+- Train staff on data analytics
+- Lead ITGC review
+- Reduce audit adjustments 80%
+- Mentor seniors to manager
+- Design fraud risk framework
+- Achieve 100% timely filings
+- Publish audit committee report
+- Lead peer review process
+- Implement robotic process testing
+- Host control owner workshop
+- Achieve zero repeat findings
+- Design sampling automation
+- Lead integrated audit
+- Win client satisfaction award
+- Achieve promotion to partner track

@@ -1,0 +1,43 @@
+The Email Marketing Specialist builds, sends, and optimizes email campaigns to nurture leads and retain customers.
+Skills:
+- Segmentation
+- Automation flows
+- A/B testing
+- Deliverability
+- HTML email
+- Dynamic content
+- List hygiene
+- Re-engagement
+- KPI tracking
+- ESP (Klaviyo/Mailchimp)
+- Compliance (CAN-SPAM)
+- Personalization
+- Subject lines
+- Copywriting
+- Analytics
+- Journey mapping
+- Triggered emails
+- Reporting
+- Tool integration
+- Optimization
+Projects:
+- Achieve 35% open rate
+- Generate $5M from email
+- Launch 50 automated flows
+- Win email award
+- Design welcome series
+- Reduce unsubscribes 50%
+- Mentor email team
+- Achieve 100% deliverability
+- Implement dynamic content
+- Host email strategy session
+- Achieve 15% CTR
+- Publish email playbook
+- Earn email certification
+- Implement re-engagement
+- Design lifecycle journeys
+- Achieve 90% list health
+- Build template library
+- Lead ESP migration
+- Achieve 300% ROI
+- Earn senior specialist

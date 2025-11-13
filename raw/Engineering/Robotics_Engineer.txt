@@ -1,0 +1,43 @@
+The Robotics Engineer designs, builds, and programs robotic systems for automation, exploration, and human assistance across industries.
+Skills:
+- ROS (Robot Operating System)
+- Kinematics and dynamics
+- Sensor fusion (LiDAR, IMU, cameras)
+- Path planning and navigation
+- Embedded systems and real-time OS
+- Actuator and motor control
+- Computer vision (OpenCV)
+- SLAM algorithms
+- Mechanical design for robotics
+- Python/C++ programming
+- Machine learning for robotics
+- Safety standards (ISO 10218)
+- Gazebo/PyBullet simulation
+- HRI (human-robot interaction)
+- Swarm robotics
+- Soft robotics
+- PCB design for robots
+- Field testing and deployment
+- Patent development
+- Team leadership
+Projects:
+- Deploy 100 autonomous warehouse robots
+- Achieve 99.9% navigation accuracy in factory
+- Win IEEE robotics competition
+- Develop surgical robot prototype
+- Reduce cycle time 60% with cobots
+- Implement vision-guided picking system
+- Mentor team to ROS certification
+- File 3 robotics patents
+- Launch underwater inspection ROV
+- Achieve ISO 13485 for medical robot
+- Design exoskeleton for rehabilitation
+- Publish in IEEE Robotics & Automation
+- Integrate AI for adaptive grasping
+- Lead disaster response robot field test
+- Reduce power consumption 40%
+- Host robotics hackathon
+- Develop swarm for agricultural monitoring
+- Achieve seamless teleoperation interface
+- Commercialize home assistant robot
+- Train 50 operators on robotic systems

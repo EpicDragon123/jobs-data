@@ -1,0 +1,45 @@
+Medical Laboratory Technologists perform tests on specimens, analyze results, and maintain lab quality for diagnosis.
+Skills:
+
+* Hematology and coagulation analysis
+* Microbiology culturing and ID
+* Chemistry and immunoassay
+* Blood banking and transfusion
+* Quality control and calibration
+* LIS proficiency
+* Specimen processing
+* Molecular diagnostics (PCR)
+* Cytology and histology prep
+* Safety and biohazard handling
+* Troubleshooting instruments
+* Research method validation
+* Phlebotomy
+* Point-of-care testing
+* Regulatory compliance (CLIA)
+* Data analysis and reporting
+* Team collaboration
+* Inventory management
+* Teaching students
+* Automation in labs
+Projects:
+
+* Implement next-gen sequencing for pathogens
+* Publish on biomarker discovery
+* Develop rapid COVID testing protocol
+* Lead lab accreditation preparation
+* Mentor techs in advanced techniques
+* Create QC dashboards
+* Host blood donor drives
+* Advocate for lab automation
+* Build a biobank for research
+* Analyze turnaround time metrics
+* Pursue specialist certification
+* Integrate AI for slide analysis
+* Collaborate on clinical studies
+* Reduce error rates
+* Advance to lab supervisor
+* Launch POCT in clinics
+* Research antibiotic resistance
+* Improve sample tracking
+* Personal method development project
+* Community health fairs testing

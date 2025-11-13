@@ -1,0 +1,43 @@
+The Financial Analyst builds models, analyzes performance, supports decision-making, and provides insights through data and forecasting.
+Skills:
+- Financial modeling (DCF, LBO)
+- Excel mastery and VBA
+- Variance analysis
+- KPI dashboard design
+- Scenario and sensitivity analysis
+- Power BI/Tableau
+- Budget vs actual reporting
+- Industry benchmarking
+- Capex justification
+- SQL for finance data
+- Presentation design
+- Ad-hoc analysis
+- P&L management
+- Cash flow forecasting
+- Competitive intelligence
+- ROI/NPV/IRR calculation
+- Data validation
+- Storytelling with numbers
+- Cross-department collaboration
+- Time series forecasting
+Projects:
+- Build 3-statement model for $1B acquisition
+- Identify $15M cost savings opportunity
+- Achieve 95% forecast accuracy
+- Launch monthly CFO dashboard
+- Win internal analyst award
+- Automate monthly reporting pack
+- Support $200M budget cycle
+- Conduct 50+ ad-hoc analyses
+- Mentor junior analysts
+- Achieve 48-hour close cycle
+- Design capex tracking tool
+- Reduce working capital by $40M
+- Present to executive committee
+- Publish industry benchmarking report
+- Implement rolling forecast process
+- Train 20 managers on finance basics
+- Achieve 100% audit readiness
+- Develop M&A screening model
+- Lead zero-based budgeting pilot
+- Integrate ESG metrics in reporting

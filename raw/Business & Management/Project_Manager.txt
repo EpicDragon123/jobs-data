@@ -1,0 +1,43 @@
+The Project Manager plans, executes, and closes projects, ensuring they are completed on time, within budget, and to scope. They coordinate teams, manage risks, and communicate progress to stakeholders.
+Skills:
+- Project planning and scheduling
+- Budget and cost management
+- Risk identification and mitigation
+- Stakeholder communication
+- Team coordination and motivation
+- Agile, Scrum, or Waterfall methodologies
+- Gantt charts and critical path analysis
+- Resource allocation
+- Change control processes
+- Quality assurance
+- Issue tracking and resolution
+- Vendor management
+- Status reporting
+- Microsoft Project or similar tools
+- Conflict resolution
+- Time management
+- Scope definition and control
+- Lessons learned documentation
+- Earned value management
+- Contract and procurement basics
+Projects:
+- Deliver new software system under budget
+- Coordinate office relocation for 200 employees
+- Launch product within 6-month timeline
+- Implement company-wide CRM rollout
+- Manage construction of new warehouse
+- Lead ISO certification project
+- Execute marketing campaign across 5 channels
+- Upgrade IT infrastructure with zero downtime
+- Organize annual conference for 1000 attendees
+- Develop mobile app from concept to launch
+- Restructure department with minimal disruption
+- Implement remote work technology stack
+- Conduct system integration post-merger
+- Achieve PMP certification personally
+- Create project template library
+- Reduce project delays by 40%
+- Automate status reporting dashboard
+- Train team on Agile practices
+- Win internal PMO excellence award
+- Mentor junior project coordinators

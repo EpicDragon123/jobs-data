@@ -1,0 +1,43 @@
+The Supply Chain Analyst provides data-driven insights, models scenarios, and tracks performance to optimize supply chain decisions.
+Skills:
+- Data visualization
+- SQL/Python
+- Scenario modeling
+- KPI development
+- Root cause analysis
+- Network optimization
+- Cost modeling
+- Forecasting support
+- Dashboard design
+- Process mapping
+- Benchmarking
+- Risk analytics
+- S&OP analytics
+- Inventory simulation
+- ERP reporting
+- Presentation skills
+- Continuous improvement
+- Cross-functional support
+- Ad-hoc analysis
+- Training
+Projects:
+- Build supply chain dashboard
+- Identify $5M savings opportunity
+- Achieve 95% data accuracy
+- Win analyst award
+- Design network optimization model
+- Reduce forecast error 30%
+- Mentor junior analysts
+- Automate monthly reporting
+- Launch risk heat map
+- Host analytics training
+- Achieve 100% KPI alignment
+- Publish performance report
+- Earn CSCA certification
+- Implement digital twin
+- Design cost-to-serve model
+- Reduce planning cycle 50%
+- Build scenario planning tool
+- Achieve zero data gaps
+- Lead S&OP analytics
+- Optimize inventory allocation

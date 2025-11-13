@@ -1,0 +1,43 @@
+The Cybersecurity Analyst monitors, detects, and responds to security threats while implementing controls to protect systems and data.
+Skills:
+- SIEM (Splunk/QRadar)
+- Threat hunting
+- Incident response
+- Vulnerability management
+- Network security
+- Endpoint protection
+- Cloud security
+- Penetration testing
+- Risk assessment
+- Compliance (NIST, CIS)
+- Forensics
+- Phishing analysis
+- Security awareness
+- IAM
+- Encryption
+- Firewall/IDS
+- Threat intelligence
+- SOC operations
+- Reporting
+- On-call
+Projects:
+- Achieve zero successful breaches
+- Reduce MTTD to <10 min
+- Implement zero-trust architecture
+- Win security analyst award
+- Lead red team exercise
+- Automate threat detection
+- Mentor junior analysts
+- Achieve SOC 2 Type II
+- Design incident playbook
+- Reduce phishing click rate 90%
+- Host security training
+- Implement EDR across fleet
+- Achieve 100% patch compliance
+- Publish threat intel report
+- Design secure SDLC
+- Lead forensic investigation
+- Achieve ISO 27001
+- Automate compliance reporting
+- Earn CISSP certification
+- Build security dashboard

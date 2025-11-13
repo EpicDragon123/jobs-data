@@ -1,0 +1,43 @@
+The Portfolio Manager constructs and manages investment portfolios to achieve risk-adjusted returns aligned with client objectives.
+Skills:
+- Asset allocation modeling
+- Security selection
+- Risk budgeting
+- Performance attribution
+- Alpha generation strategies
+- ESG integration
+- Derivatives hedging
+- Rebalancing discipline
+- Client reporting
+- Benchmark tracking
+- Factor investing
+- Liquidity management
+- Tax-aware investing
+- Manager due diligence
+- Behavioral finance
+- Python for portfolio analytics
+- GIPS compliance
+- Presentation skills
+- Relationship management
+- Crisis navigation
+Projects:
+- Outperform benchmark by 300 bps
+- Grow AUM to $5B
+- Win portfolio manager award
+- Launch ESG equity fund
+- Achieve 5-star Morningstar rating
+- Mentor analysts to PM
+- Implement smart beta strategy
+- Reduce tracking error to 0.5%
+- Achieve 95% client retention
+- Publish quarterly commentary
+- Design tax-loss harvesting program
+- Lead fund merger
+- Achieve top decile performance
+- Host investor webinar
+- Implement risk parity overlay
+- Achieve GIPS verification
+- Design direct indexing offering
+- Reduce turnover 40%
+- Win institutional mandate
+- Build custom client solutions

@@ -1,0 +1,43 @@
+The Compliance Analyst ensures adherence to regulations, policies, and ethical standards through monitoring, testing, and reporting.
+Skills:
+- Regulatory knowledge (SEC, FINRA)
+- Compliance monitoring
+- Policy writing
+- Testing and surveillance
+- Trade surveillance
+- AML/KYC
+- Risk assessment
+- Training programs
+- Regulatory filings
+- Audit coordination
+- Data analytics
+- Code of ethics
+- Conflict management
+- Licensing tracking
+- Complaint handling
+- Reg BI compliance
+- GDPR/CCPA
+- Report writing
+- Stakeholder training
+- System implementation
+Projects:
+- Achieve 100% testing completion
+- Implement new reg tech tool
+- Win compliance award
+- Design AML program
+- Train 500 employees
+- Achieve zero findings
+- Mentor analysts
+- Launch surveillance dashboard
+- Host mock audit
+- Achieve Reg BI readiness
+- Reduce policy violations 80%
+- Publish compliance newsletter
+- Lead FINRA exam
+- Implement trade monitoring
+- Design conflict matrix
+- Achieve GDPR certification
+- Host ethics training
+- Automate license tracking
+- Achieve clean audit
+- Build compliance calendar

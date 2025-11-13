@@ -1,0 +1,43 @@
+The Database Administrator manages database systems for performance, availability, security, and scalability.
+Skills:
+- SQL tuning
+- Backup/recovery
+- High availability
+- Replication
+- Partitioning
+- Index optimization
+- Cloud databases
+- Monitoring
+- Security hardening
+- Migration
+- Capacity planning
+- Disaster recovery
+- Performance troubleshooting
+- Automation
+- Documentation
+- Oracle/MySQL/PostgreSQL
+- NoSQL
+- Data modeling
+- Compliance
+- Mentoring
+Projects:
+- Achieve 99.999% DB uptime
+- Reduce query time 80%
+- Implement always-on cluster
+- Win DBA of the year
+- Migrate to cloud DB
+- Automate backup verification
+- Mentor junior DBAs
+- Achieve zero data corruption
+- Design sharding strategy
+- Reduce storage cost 40%
+- Host performance tuning workshop
+- Implement encryption at rest
+- Achieve GDPR compliance
+- Design disaster recovery
+- Automate index maintenance
+- Achieve 100% monitoring
+- Publish database standards
+- Lead major version upgrade
+- Earn Oracle certified master
+- Build self-service query tool

@@ -1,0 +1,43 @@
+The Systems Engineer integrates hardware, software, and human elements into cohesive systems, managing requirements, interfaces, and lifecycle from concept to disposal.
+Skills:
+- Requirements engineering (DOORS)
+- Model-based systems engineering (MBSE)
+- SysML/UML modeling
+- Interface control documents
+- Verification and validation planning
+- Risk management (FMEA, FTA)
+- Configuration management
+- Trade studies and decision analysis
+- System architecture design
+- Integration and test planning
+- Lifecycle cost analysis
+- Standards (INCOSE, ISO 15288)
+- Simulation and modeling
+- Reliability engineering
+- Human systems integration
+- Agile systems engineering
+- Digital thread/twin
+- Safety engineering
+- Stakeholder management
+- Technical leadership
+Projects:
+- Lead MBSE transition for $500M program
+- Achieve 100% requirements traceability
+- Reduce integration issues by 70%
+- Deliver system on-time for satellite launch
+- Win INCOSE systems award
+- Implement digital thread across lifecycle
+- Conduct successful critical design review
+- Optimize system for 25% cost reduction
+- Mentor SEs to CSEP certification
+- Design resilient cyber-physical system
+- Achieve zero safety incidents in deployment
+- Publish in Systems Engineering Journal
+- Lead multi-contractor integration
+- Implement automated V&V testing
+- Design modular open system architecture
+- Reduce schedule risk via simulation
+- Host systems thinking workshop
+- Achieve seamless human-machine interface
+- Develop system retirement plan
+- Lead international standards committee

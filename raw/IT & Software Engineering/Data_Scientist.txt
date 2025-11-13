@@ -1,0 +1,43 @@
+The Data Scientist applies statistical modeling, machine learning, and analytics to extract insights and drive data-informed decisions.
+Skills:
+- Python/R
+- Statistical analysis
+- Machine learning
+- Experiment design
+- Feature engineering
+- Model validation
+- A/B testing
+- SQL
+- Visualization (Tableau)
+- Deep learning
+- NLP/computer vision
+- Causal inference
+- Time series
+- Big data tools
+- Model deployment
+- Business acumen
+- Storytelling
+- Reproducibility
+- Ethics in AI
+- Collaboration
+Projects:
+- Increase revenue 15% via pricing model
+- Achieve 95% model accuracy
+- Launch recommendation engine
+- Win data science competition
+- Reduce churn 30%
+- Mentor junior scientists
+- Implement causal impact study
+- Achieve 100 experiments/year
+- Publish in Kaggle
+- Design dashboard adopted by execs
+- Achieve model in production
+- Host ML brown bag
+- Implement bias detection
+- Reduce false positives 80%
+- Design uplift modeling
+- Achieve 5x ROI on project
+- Lead cross-functional initiative
+- Publish research paper
+- Earn senior data scientist
+- Build automated reporting

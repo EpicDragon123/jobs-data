@@ -1,0 +1,43 @@
+3D Modelers create three-dimensional digital assets for games, films, architecture, products, and VR, sculpting, texturing, and optimizing models for various pipelines.
+Skills:
+- Proficiency in Blender, Maya, or 3ds Max
+- ZBrush for high-poly sculpting
+- Texturing in Substance Painter
+- UV mapping and unwrapping
+- Retopology and optimization
+- PBR material creation
+- Rigging basics
+- Hard surface modeling
+- Organic sculpting (characters, creatures)
+- Baking maps (normal, AO)
+- LOD creation for games
+- Exporting to engines (Unity, Unreal)
+- Collaboration in pipelines
+- Topology for animation
+- Photogrammetry basics
+- VR/AR modeling
+- Printing for 3D prototypes
+- Portfolio reel and breakdown sheets
+- Feedback iteration
+- Efficiency in workflows
+Projects:
+- Model and texture a game character
+- Create environment assets for a scene
+- Sculpt a hyper-realistic portrait
+- Design product visualizations
+- Build architectural interiors
+- Produce props for film VFX
+- Optimize models for mobile games
+- Collaborate on a VR experience
+- Enter 3D art contests
+- Freelance for indie studios
+- Experiment with procedural modeling
+- Create animated turntables
+- Design hard surface vehicles
+- Integrate with motion capture
+- Build a personal asset library
+- Teach 3D modeling tutorials
+- Win awards like CG Society
+- Advance to lead modeler or TD
+- Explore generative 3D art
+- Print and paint physical models

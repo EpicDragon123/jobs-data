@@ -1,0 +1,43 @@
+The Frontend Developer builds user interfaces and experiences using HTML, CSS, JavaScript, and modern frameworks to create responsive, accessible web applications.
+Skills:
+- React/Vue/Angular
+- HTML5/CSS3
+- TypeScript
+- Responsive design
+- State management (Redux/Zustand)
+- Performance optimization
+- Accessibility (WCAG)
+- CSS-in-JS (styled-components)
+- Web vitals (LCP, CLS)
+- Testing (Jest, Cypress)
+- Build tools (Vite/Webpack)
+- UI/UX principles
+- Browser compatibility
+- PWA development
+- Animation libraries
+- Design systems
+- Figma to code
+- SEO best practices
+- Code splitting
+- Internationalization
+Projects:
+- Launch redesigned homepage with 50% faster load
+- Achieve 100 Lighthouse score
+- Implement dark mode across app
+- Win frontend innovation award
+- Build design system with 200 components
+- Reduce bundle size 60%
+- Achieve WCAG 2.1 AA compliance
+- Mentor junior devs on React
+- Implement real-time collaboration feature
+- Launch PWA with offline support
+- Achieve 95% mobile responsiveness
+- Integrate WebAssembly module
+- Host accessibility workshop
+- Implement A/B testing framework
+- Achieve zero layout shifts
+- Design animation micro-interactions
+- Automate visual regression testing
+- Launch internationalization for 5 languages
+- Achieve 4.8/5 user satisfaction
+- Publish frontend blog series

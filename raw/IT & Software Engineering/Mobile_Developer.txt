@@ -1,0 +1,43 @@
+The Mobile Developer builds native or cross-platform mobile applications for iOS and Android with focus on performance and user experience.
+Skills:
+- Swift/Kotlin
+- React Native/Flutter
+- Mobile UI/UX
+- App Store deployment
+- Offline support
+- Push notifications
+- Location services
+- Camera/AR integration
+- Performance profiling
+- Testing (XCTest/Espresso)
+- CI/CD for mobile
+- Accessibility
+- Security (Keychain)
+- Analytics integration
+- App size optimization
+- Beta testing
+- Crash reporting
+- Internationalization
+- Widget/Extension
+- Mentoring
+Projects:
+- Launch app with 1M downloads
+- Achieve 4.8 app store rating
+- Implement biometric auth
+- Win mobile dev award
+- Reduce crash rate to 0.1%
+- Design offline-first architecture
+- Mentor mobile team
+- Achieve 60 FPS performance
+- Launch tablet optimization
+- Implement in-app purchases
+- Host mobile brown bag
+- Achieve GDPR compliance
+- Design AR feature
+- Reduce APK size 50%
+- Implement CI/CD pipeline
+- Achieve 100K DAU
+- Publish app architecture
+- Lead app redesign
+- Earn iOS/Android certification
+- Build internal SDK

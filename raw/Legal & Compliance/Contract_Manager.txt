@@ -1,0 +1,45 @@
+Contract Managers oversee the lifecycle of contracts, ensuring compliance, risk mitigation, and value optimization for the organization.
+Skills:
+
+* Contract drafting and redlining
+* Negotiation support
+* CLM software (DocuSign, Icertis)
+* Risk and obligation tracking
+* Vendor performance monitoring
+* Renewal and termination
+* SLA/KPI enforcement
+* Dispute resolution
+* Regulatory compliance in contracts
+* Data extraction and reporting
+* Cross-functional coordination
+* Training on contract policy
+* Insurance and indemnity review
+* Global contract templates
+* AI contract analysis
+* Budget alignment
+* Audit preparation
+* Change management
+* Stakeholder management
+* Certification (CCCM)
+Projects:
+
+* Implement enterprise CLM system
+* Publish contract playbook
+* Automate renewal alerts
+* Lead supplier contract overhaul
+* Mentor contract specialists
+* Create KPI dashboard
+* Host negotiation workshops
+* Advocate for standard terms
+* Build obligation tracking tool
+* Analyze contract leakage
+* Pursue NCMA certification
+* AI clause library
+* Collaborate on M&A contracts
+* Reduce cycle time
+* Advance to director
+* Tele-contract reviews
+* Research smart contracts
+* Improve vendor scores
+* Personal contract templates repo
+* Industry benchmark study

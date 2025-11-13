@@ -1,0 +1,43 @@
+The Backend Developer builds server-side logic, APIs, databases, and infrastructure to power applications with scalability, security, and performance.
+Skills:
+- Node.js/Python/Java/Go
+- RESTful API design
+- Database design (SQL/NoSQL)
+- Authentication (OAuth/JWT)
+- Caching (Redis/Memcached)
+- Message queues (Kafka/RabbitMQ)
+- Microservices
+- ORM (Prisma/Sequelize)
+- GraphQL
+- Rate limiting
+- Logging and monitoring
+- Error handling
+- Background jobs
+- WebSockets
+- Serverless functions
+- Docker/Kubernetes
+- Security best practices
+- Performance tuning
+- Data modeling
+- Technical leadership
+Projects:
+- Design API serving 1B requests/day
+- Reduce database query time 80%
+- Implement event-driven architecture
+- Achieve 99.99% API uptime
+- Win backend excellence award
+- Migrate monolith to microservices
+- Implement distributed tracing
+- Design sharding strategy
+- Achieve zero data loss in failover
+- Mentor team on clean architecture
+- Implement CQRS pattern
+- Launch GraphQL federation
+- Reduce memory usage 50%
+- Host system design workshop
+- Implement canary deployments
+- Design idempotent APIs
+- Achieve PCI DSS compliance
+- Automate database migrations
+- Publish internal API guidelines
+- Earn senior backend title

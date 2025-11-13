@@ -1,0 +1,43 @@
+The Solutions Architect designs technical solutions aligning business needs with technology capabilities across cloud, integration, and infrastructure.
+Skills:
+- TOGAF/Zachman
+- Requirements gathering
+- Technology evaluation
+- Cost-benefit analysis
+- High-level design
+- Integration patterns
+- Cloud migration
+- Security architecture
+- Performance modeling
+- Stakeholder management
+- Presentation skills
+- Vendor assessment
+- Proof of concept
+- Roadmap planning
+- Risk assessment
+- Standards compliance
+- Diagramming
+- Business acumen
+- Technical leadership
+- Documentation
+Projects:
+- Design $50M digital transformation
+- Achieve 100% stakeholder buy-in
+- Win architect of the year
+- Lead RFP response
+- Design hybrid cloud solution
+- Reduce TCO 40%
+- Mentor junior architects
+- Achieve executive approval
+- Host architecture review
+- Design API gateway
+- Implement reference architecture
+- Achieve 6-month delivery
+- Publish solution brief
+- Design data sovereignty
+- Lead POC for AI platform
+- Achieve compliance readiness
+- Design disaster recovery
+- Earn TOGAF certification
+- Build architecture repository
+- Present at industry conference

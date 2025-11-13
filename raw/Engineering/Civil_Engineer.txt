@@ -1,0 +1,43 @@
+The Civil Engineer plans, designs, and oversees construction and maintenance of infrastructure projects such as roads, bridges, dams, and water systems.
+Skills:
+- Structural analysis software (SAP2000, ETABS)
+- Site development and grading
+- Geotechnical investigation coordination
+- Construction management
+- AutoCAD Civil 3D
+- Hydraulics and hydrology
+- Transportation engineering
+- Permitting and regulatory compliance
+- Cost estimation and scheduling
+- Survey interpretation
+- Stormwater management
+- Pavement design
+- BIM integration
+- Seismic design principles
+- Contract administration
+- Erosion control
+- Traffic impact studies
+- Public works specifications
+- Risk assessment
+- Sustainability in infrastructure
+Projects:
+- Design $50M highway interchange
+- Achieve LEED certification for public building
+- Reduce flood risk for 10,000 residents
+- Complete bridge replacement 3 months early
+- Win ASCE project of the year
+- Implement permeable pavement system
+- Retrofit dam for climate resilience
+- Lead public outreach for rail extension
+- Achieve 98% on-time material delivery
+- Mentor EITs to PE licensure
+- Design zero-discharge wastewater facility
+- Optimize traffic flow reducing congestion 40%
+- Conduct forensic analysis of failed structure
+- Develop city-wide bike master plan
+- Implement GIS for asset management
+- Secure $10M federal infrastructure grant
+- Design coastal erosion protection
+- Achieve 25% cost savings via value engineering
+- Publish in Civil Engineering Magazine
+- Lead multi-disciplinary design charrette

@@ -1,0 +1,43 @@
+The Aerospace Engineer designs, tests, and maintains aircraft, spacecraft, or defense systems, applying aerodynamics, propulsion, and materials science.
+Skills:
+- Aerodynamics and CFD (ANSYS Fluent)
+- Flight mechanics and control
+- Propulsion system design
+- Composite materials
+- Aerospace structures
+- Orbital mechanics
+- Avionics and fly-by-wire
+- Wind tunnel testing
+- Systems engineering (DO-178, DO-254)
+- CATIA/NX modeling
+- Fatigue and damage tolerance
+- Space environment effects
+- Rocket propulsion
+- UAV/drone development
+- Thermal protection systems
+- FAA/EASA certification
+- Mission analysis
+- GNC (guidance, navigation, control)
+- Additive manufacturing for aerospace
+- Risk analysis (FMEA, FTA)
+Projects:
+- Design composite wing for 20% fuel savings
+- Lead satellite constellation deployment
+- Achieve first flight of eVTOL prototype
+- Win AIAA design competition
+- Certify new engine component
+- Reduce launch vehicle mass by 15%
+- Develop hypersonic wind tunnel model
+- Implement digital twin for aircraft health
+- Mentor team to aerospace PE
+- Design Mars rover mobility system
+- Achieve 100 successful drone deliveries
+- Publish in Journal of Aircraft
+- Lead structural test campaign
+- Design reusable rocket landing system
+- Reduce noise 10 EPNdB for new jet
+- Integrate electric propulsion
+- Conduct orbital debris analysis
+- Achieve zero anomalies in space mission
+- Host aerospace career panel
+- Develop formation flying algorithm

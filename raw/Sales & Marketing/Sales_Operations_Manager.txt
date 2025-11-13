@@ -1,0 +1,43 @@
+The Sales Operations Manager optimizes processes, tools, and data to increase sales productivity and forecast accuracy.
+Skills:
+- Salesforce admin
+- Territory design
+- Comp planning
+- Pipeline analytics
+- Deal desk
+- Forecasting models
+- Quota setting
+- Enablement content
+- KPI framework
+- Process mapping
+- Data hygiene
+- Reporting
+- Tool evaluation
+- Change management
+- Cross-functional alignment
+- Training
+- ROI analysis
+- Compliance
+- Automation
+- Governance
+Projects:
+- Achieve 98% forecast accuracy
+- Reduce admin time 50%
+- Implement CPQ
+- Win sales ops award
+- Design territory model
+- Launch deal desk
+- Mentor ops team
+- Achieve 100% data compliance
+- Design comp dashboard
+- Host SKO ops track
+- Achieve 90% CRM adoption
+- Publish ops playbook
+- Earn Salesforce Admin cert
+- Implement AI forecasting
+- Design quota methodology
+- Achieve zero payout errors
+- Build ops COE
+- Lead system migration
+- Achieve 200% ROI on tools
+- Earn Director title

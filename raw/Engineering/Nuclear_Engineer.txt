@@ -1,0 +1,43 @@
+The Nuclear Engineer designs, operates, and maintains nuclear systems for power generation, medical applications, and research while ensuring safety and compliance.
+Skills:
+- Reactor physics and neutronics
+- Radiation shielding design
+- Thermal-hydraulics analysis
+- Nuclear safety analysis (PSA)
+- MCNP/serpent modeling
+- Fuel cycle management
+- Radiation detection and dosimetry
+- NRC/IAEA regulations
+- Decommissioning planning
+- Fusion technology basics
+- Waste management
+- Criticality safety
+- Monte Carlo simulations
+- Control rod design
+- Emergency planning
+- Non-proliferation safeguards
+- Materials in nuclear environments
+- Risk-informed decision making
+- Technical specifications
+- Mentoring and training
+Projects:
+- Design SMR for 300 MW output
+- Achieve zero reportable events in plant
+- Extend fuel cycle by 24 months
+- Win ANS outstanding achievement
+- Implement digital I&C upgrade
+- Lead license renewal application
+- Develop medical isotope production
+- Reduce dose to ALARA levels
+- Mentor engineers to SRO certification
+- Publish in Nuclear Science and Engineering
+- Design passive safety system
+- Achieve INPO 1 rating
+- Conduct severe accident simulation
+- Implement advanced fuel cladding
+- Lead public acceptance outreach
+- Design fusion blanket test module
+- Achieve waste volume reduction 50%
+- Host nuclear safety workshop
+- Develop microreactor for remote power
+- Secure DOE funding for R&D

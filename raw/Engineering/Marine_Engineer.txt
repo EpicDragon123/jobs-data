@@ -1,0 +1,43 @@
+The Marine Engineer designs, builds, and maintains ships, offshore structures, and marine systems for safety, efficiency, and environmental compliance.
+Skills:
+- Naval architecture principles
+- Ship stability and trim
+- Marine propulsion systems
+- Hull form design and CFD
+- Classification society rules (ABS, DNV)
+- Structural analysis of vessels
+- Ballast water management
+- Marine corrosion protection
+- DP systems and thrusters
+- Offshore platform design
+- Piping and HVAC for ships
+- Dry docking and repair
+- Fuel efficiency optimization
+- LNG and alternative fuels
+- Vibration and noise control
+- Salvage engineering
+- Regulatory compliance (IMO, SOLAS)
+- Risk assessment at sea
+- Project management
+- Sea trial coordination
+Projects:
+- Design 15,000 TEU container ship
+- Retrofit scrubber on 10 vessels
+- Achieve EEDI Phase 3 compliance
+- Win SNAME innovation award
+- Design offshore wind installation vessel
+- Reduce fuel consumption 25%
+- Lead FPSO conversion project
+- Implement ballast water treatment
+- Mentor naval architects to PE
+- Publish in Marine Technology
+- Design autonomous surface vessel
+- Achieve zero oil spills in fleet
+- Optimize propeller for 8% efficiency
+- Conduct inclining experiment
+- Design arctic icebreaker bow
+- Implement predictive maintenance at sea
+- Lead damage stability upgrade
+- Achieve IMO Polar Code certification
+- Host marine decarbonization forum
+- Design hybrid ferry propulsion

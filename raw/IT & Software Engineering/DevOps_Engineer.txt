@@ -1,0 +1,43 @@
+The DevOps Engineer automates infrastructure, streamlines deployments, and ensures system reliability through CI/CD, IaC, and monitoring.
+Skills:
+- Terraform/CloudFormation
+- Kubernetes/EKS/GKE
+- CI/CD (Jenkins/GitHub Actions)
+- Linux administration
+- Scripting (Bash/Python)
+- Monitoring (Prometheus/Grafana)
+- Logging (ELK/Splunk)
+- Cloud platforms
+- GitOps (ArgoCD/Flux)
+- Security scanning
+- Incident response
+- Capacity planning
+- Disaster recovery
+- Cost optimization
+- Container orchestration
+- Service mesh (Istio)
+- Immutable infrastructure
+- On-call rotation
+- SRE principles
+- Collaboration
+Projects:
+- Achieve 100 deploys/day
+- Reduce MTTR to <15 min
+- Implement GitOps across 50 services
+- Win DevOps excellence award
+- Automate infra with Terraform
+- Achieve 99.999% uptime
+- Reduce cloud spend 35%
+- Mentor SRE team
+- Implement chaos engineering
+- Design blue-green deployments
+- Achieve zero-downtime migrations
+- Launch self-service platform
+- Host incident retrospective
+- Implement golden signals dashboard
+- Achieve SOC 2 automation
+- Design canary analysis
+- Automate certificate rotation
+- Publish DevOps playbook
+- Lead multi-region failover
+- Earn principal DevOps title

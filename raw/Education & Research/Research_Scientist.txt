@@ -1,0 +1,43 @@
+The Research Scientist designs and conducts experiments, analyzes data, publishes findings, and develops innovations in scientific domains, often in industry, government, or academic labs.
+Skills:
+- Experimental design and execution
+- Statistical analysis and modeling
+- Scientific writing and publishing
+- Laboratory techniques and safety
+- Instrumentation operation
+- Hypothesis testing
+- Data visualization
+- Literature review
+- Collaboration with cross-functional teams
+- Patent application
+- Project management in research
+- Funding proposal writing
+- Peer review process
+- Reproducibility standards
+- Bioinformatics or domain tools
+- Presentation at scientific meetings
+- Ethical standards in research
+- Machine learning in science
+- Regulatory compliance
+- Mentorship of junior researchers
+Projects:
+- Publish breakthrough in Nature/Science
+- Develop new assay with 95% accuracy
+- Secure industry R&D partnership
+- File 3 patents from discoveries
+- Lead multi-year clinical trial
+- Achieve 100+ citations per paper
+- Present at 5 international conferences
+- Win young investigator award
+- Build automated data pipeline
+- Collaborate with national lab
+- Mentor 2 students to publication
+- Validate new therapeutic target
+- Launch open-source software tool
+- Secure $500K grant
+- Establish industry advisory role
+- Achieve ISO lab certification
+- Publish meta-analysis review
+- Develop prototype device
+- Host research symposium
+- Transition discovery to startup

@@ -1,0 +1,43 @@
+The Machine Learning Engineer builds, deploys, and maintains production ML systems with focus on scalability and reliability.
+Skills:
+- ML frameworks (TensorFlow/PyTorch)
+- MLOps (Kubeflow/MLflow)
+- Feature stores
+- Model serving
+- Pipeline automation
+- A/B testing infra
+- Monitoring drift
+- Scalable training
+- GPU optimization
+- Experiment tracking
+- Model registry
+- CI/CD for ML
+- Data versioning
+- Security in ML
+- Cost management
+- Distributed training
+- Edge deployment
+- Reproducibility
+- Documentation
+- Leadership
+Projects:
+- Deploy model serving 1M predictions/sec
+- Reduce inference cost 70%
+- Achieve 99.9% model uptime
+- Win MLOps innovation award
+- Implement feature store
+- Automate model retraining
+- Mentor ML engineers
+- Design drift detection
+- Achieve 50 models in production
+- Host ML system design
+- Implement canary for models
+- Reduce training time 80%
+- Publish MLOps framework
+- Achieve SOC 2 for ML
+- Design multi-tenant inference
+- Lead model governance
+- Achieve 6-month roadmap
+- Earn staff ML engineer
+- Build self-serve prediction API
+- Implement federated learning

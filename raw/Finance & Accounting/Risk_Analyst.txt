@@ -1,0 +1,43 @@
+The Risk Analyst identifies, measures, and mitigates financial, operational, and market risks using quantitative and qualitative methods.
+Skills:
+- Risk modeling (VaR, stress testing)
+- Monte Carlo simulation
+- Credit risk scoring
+- Operational risk framework
+- ERM program design
+- Key risk indicators (KRIs)
+- Scenario analysis
+- Basel III/IV compliance
+- Data analytics for risk
+- Governance and reporting
+- Insurance risk transfer
+- Fraud analytics
+- Liquidity risk management
+- Counterparty risk
+- Model validation
+- SQL and Python for risk
+- Heat maps and dashboards
+- Policy writing
+- Training and awareness
+- Audit coordination
+Projects:
+- Implement enterprise risk platform
+- Achieve 95% KRI monitoring
+- Reduce credit losses 30%
+- Win risk management award
+- Design stress testing framework
+- Identify $10M operational risk
+- Automate risk reporting
+- Mentor analysts to senior
+- Achieve Basel IV readiness
+- Launch fraud detection ML model
+- Design liquidity contingency plan
+- Publish risk appetite statement
+- Lead cyber risk quantification
+- Achieve zero major incidents
+- Host risk committee training
+- Implement model risk policy
+- Design ESG risk framework
+- Achieve 100% policy compliance
+- Build real-time risk dashboard
+- Lead third-party risk program

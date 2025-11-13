@@ -1,0 +1,43 @@
+The Cloud Architect designs scalable, secure, and cost-effective cloud solutions aligned with business objectives using best practices.
+Skills:
+- Multi-cloud strategy
+- Well-Architected Framework
+- Cost optimization
+- Security architecture
+- High availability design
+- Disaster recovery
+- Serverless architecture
+- Container strategy
+- Networking (VPC, Direct Connect)
+- Identity management
+- Compliance (GDPR, HIPAA)
+- Migration planning
+- Landing zone design
+- FinOps practices
+- IaC leadership
+- Performance tuning
+- Vendor management
+- Technical governance
+- Solution diagramming
+- Executive presentation
+Projects:
+- Design $10M cloud migration
+- Achieve 50% cost reduction
+- Implement zero-trust security
+- Win cloud architect award
+- Design multi-region HA
+- Achieve 100% Well-Architected
+- Mentor cloud engineers
+- Launch FinOps practice
+- Design serverless platform
+- Achieve HIPAA compliance
+- Implement landing zone
+- Host architecture review board
+- Design data lake architecture
+- Achieve 99.99% availability
+- Publish cloud cost guide
+- Lead vendor RFP
+- Design hybrid cloud strategy
+- Achieve carbon-neutral footprint
+- Earn AWS/Azure solutions architect pro
+- Build cloud center of excellence

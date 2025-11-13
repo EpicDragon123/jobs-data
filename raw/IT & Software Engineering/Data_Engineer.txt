@@ -1,0 +1,43 @@
+The Data Engineer builds and maintains data pipelines, warehouses, and infrastructure to enable reliable data flow and analytics.
+Skills:
+- ETL/ELT pipelines
+- Spark/Airflow
+- Data modeling (Kimball)
+- SQL/NoSQL
+- Cloud data platforms
+- Data quality
+- Streaming (Kafka/Flink)
+- Data lakes (S3/Delta)
+- Python/Scala
+- Schema design
+- Partitioning strategies
+- Cost optimization
+- Data governance
+- CI/CD for data
+- Monitoring pipelines
+- Data security
+- Real-time processing
+- dbt proficiency
+- Orchestration
+- Documentation
+Projects:
+- Build lake serving 1PB data
+- Achieve 99.9% pipeline SLA
+- Reduce data latency to <5 min
+- Win data engineering award
+- Implement dbt models
+- Design real-time dashboard
+- Mentor data engineers
+- Achieve GDPR compliance
+- Automate data quality checks
+- Launch data mesh domain
+- Reduce storage cost 40%
+- Host data modeling workshop
+- Implement change data capture
+- Achieve zero data loss
+- Design event-driven pipeline
+- Publish data lineage tool
+- Lead data migration
+- Achieve 100% test coverage
+- Design cost allocation tags
+- Earn principal data engineer

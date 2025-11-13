@@ -1,0 +1,43 @@
+The Mechanical Engineer designs, analyzes, and improves mechanical systems, machines, and tools using principles of motion, energy, and force to ensure functionality, safety, and efficiency.
+Skills:
+- CAD modeling (SolidWorks, AutoCAD)
+- Finite element analysis (FEA)
+- Thermodynamics and heat transfer
+- Fluid mechanics
+- Materials selection and testing
+- Machine design and kinematics
+- Prototyping and 3D printing
+- Tolerance analysis and GD&T
+- Vibration and dynamics
+- Project management
+- HVAC system design
+- Failure mode analysis (FMEA)
+- Manufacturing processes
+- Technical drawing and documentation
+- MATLAB/Simulink
+- DFM/DFA principles
+- Energy efficiency optimization
+- Patent development
+- Cross-disciplinary collaboration
+- Regulatory standards (ASME, ISO)
+Projects:
+- Design energy-efficient HVAC for net-zero building
+- Reduce component weight by 25% using topology optimization
+- Lead prototype build for new consumer product
+- Achieve 99.9% reliability in robotic arm
+- Win internal innovation award
+- File mechanical system patent
+- Implement predictive maintenance using IoT
+- Retrofit factory equipment for 30% speed increase
+- Conduct thermal simulation for electronics cooling
+- Mentor junior engineers on CAD best practices
+- Achieve ISO 9001 certification for design process
+- Develop automated assembly fixture
+- Optimize gear train for 40% noise reduction
+- Lead cross-functional product launch
+- Simulate crash safety for vehicle component
+- Design modular tooling system
+- Reduce material costs by $200K annually
+- Publish in ASME Journal
+- Integrate additive manufacturing into production
+- Achieve 6-sigma quality in new mechanism

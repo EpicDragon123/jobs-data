@@ -1,0 +1,43 @@
+The Inventory Manager optimizes stock levels, minimizes obsolescence, and ensures product availability through forecasting and control systems.
+Skills:
+- Inventory modeling
+- ABC/XYZ analysis
+- Safety stock calculation
+- Cycle counting
+- WMS implementation
+- Obsolescence management
+- Multi-echelon optimization
+- Demand variability
+- KPI tracking
+- Root cause analysis
+- Vendor-managed inventory
+- Slotting optimization
+- Returns processing
+- Data analytics
+- Cross-functional collaboration
+- ERP mastery
+- Audit preparation
+- Team leadership
+- Process documentation
+- Continuous improvement
+Projects:
+- Reduce inventory $15M
+- Achieve 99% inventory accuracy
+- Implement WMS with RFID
+- Win inventory award
+- Design safety stock model
+- Reduce obsolescence 80%
+- Mentor inventory analysts
+- Achieve 95% service level
+- Launch VMI with key suppliers
+- Implement slotting optimization
+- Reduce stockouts to <1%
+- Host inventory training
+- Achieve zero audit discrepancies
+- Design slow-moving report
+- Publish inventory policy
+- Earn CSCP certification
+- Implement cycle count automation
+- Achieve 6 inventory turns
+- Build demand-driven replenishment
+- Optimize returns process

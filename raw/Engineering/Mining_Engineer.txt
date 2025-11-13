@@ -1,0 +1,43 @@
+The Mining Engineer plans and manages extraction of mineral resources, ensuring safety, efficiency, and environmental responsibility in surface or underground operations.
+Skills:
+- Mine planning and design (Surpac, Vulcan)
+- Rock mechanics and ground control
+- Ventilation system design
+- Drilling and blasting optimization
+- Equipment selection and maintenance
+- Mineral processing basics
+- Geotechnical modeling
+- Mine safety (MSHA, OSHA)
+- Reserves estimation (JORC, NI 43-101)
+- Dewatering and pumping
+- Haul road design
+- Cost control and budgeting
+- Autonomous mining systems
+- Tailings dam management
+- Rehabilitation and closure
+- Explosives engineering
+- Risk management
+- Survey and grade control
+- Sustainability reporting
+- Community engagement
+Projects:
+- Open new pit with 20-year LOM
+- Achieve 95% ore recovery
+- Implement autonomous haulage fleet
+- Win SME safety award
+- Reduce dilution by 50%
+- Design underground block cave
+- Achieve zero lost-time injuries
+- Optimize blast fragmentation
+- Mentor engineers to PE in mining
+- Publish in Mining Engineering Magazine
+- Implement real-time ore tracking
+- Design tailings storage facility
+- Reduce energy intensity 30%
+- Lead mine closure plan
+- Achieve ISO 14001 certification
+- Implement water recycling system
+- Host ventilation workshop
+- Develop digital mine model
+- Achieve record production month
+- Secure $500M expansion funding

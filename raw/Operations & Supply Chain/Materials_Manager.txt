@@ -1,0 +1,43 @@
+The Materials Manager oversees material planning, procurement, and inventory to ensure production continuity at optimal cost.
+Skills:
+- MRP leadership
+- Material scheduling
+- Supplier scheduling
+- Inventory control
+- Kanban systems
+- PFEP
+- BOM management
+- Cost reduction
+- Risk mitigation
+- Team leadership
+- ERP expertise
+- Data accuracy
+- Continuous improvement
+- Vendor collaboration
+- Capacity alignment
+- Obsolescence
+- Reporting
+- Training
+- Compliance
+- Analytics
+Projects:
+- Reduce material variance 90%
+- Achieve 100% material availability
+- Implement PFEP for 500 parts
+- Win materials award
+- Launch supplier kanban
+- Reduce inventory 25%
+- Mentor planners
+- Achieve zero line stops
+- Design material flow
+- Host scheduling training
+- Achieve 99% BOM accuracy
+- Publish materials policy
+- Earn CPIM certification
+- Implement consignment
+- Reduce obsolescence $1M
+- Design risk buffer
+- Achieve 6 turns
+- Build materials dashboard
+- Lead ERP cleanup
+- Optimize lot sizes

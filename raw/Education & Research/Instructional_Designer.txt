@@ -1,0 +1,43 @@
+The Instructional Designer collaborates with subject matter experts to create engaging, effective learning experiences using pedagogical principles and multimedia technologies.
+Skills:
+- Learning experience design
+- ADDIE/SAM model application
+- Storyboarding and prototyping
+- E-learning authoring tools
+- Multimedia production
+- Accessibility standards (WCAG)
+- Learning objectives alignment
+- Assessment design
+- LMS integration
+- Adult learning theory
+- UX/UI for education
+- Data-driven iteration
+- Project management
+- Faculty collaboration
+- Microlearning design
+- Gamification strategies
+- Mobile learning
+- Evaluation frameworks
+- Content curation
+- Blended learning design
+Projects:
+- Design 12-week online certification
+- Achieve 95% course completion rate
+- Develop 50 interactive SCORM modules
+- Implement xAPI tracking dashboard
+- Win e-learning design award
+- Create accessible video series
+- Launch microcredential program
+- Reduce development time by 40%
+- Train 100 faculty on tools
+- Build reusable template library
+- Integrate AR into training
+- Achieve 4.8/5 learner satisfaction
+- Develop VR simulation module
+- Automate quiz generation
+- Lead design thinking workshop
+- Publish ID case study
+- Create persona-based learning paths
+- Implement adaptive learning system
+- Mentor junior designers
+- Align content to competency framework

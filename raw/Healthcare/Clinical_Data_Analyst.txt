@@ -1,0 +1,45 @@
+Clinical Data Analysts manage health data, perform analytics, and support decision-making with insights from EHR and trials.
+Skills:
+
+* SQL and database querying
+* Python/R for analysis
+* Data visualization (Tableau)
+* EHR data extraction
+* Statistical modeling
+* Machine learning basics
+* HIPAA compliance
+* Clinical terminology (SNOMED)
+* Quality metrics reporting
+* Predictive analytics
+* Research support
+* Dashboard development
+* Natural language processing
+* Big data tools (Hadoop)
+* Team communication
+* Project management
+* AI ethics in health
+* Outcome tracking
+* Regulatory reporting
+* Teaching data literacy
+Projects:
+
+* Build predictive readmission model
+* Publish on EHR data mining
+* Lead population health analytics
+* Create real-time dashboards
+* Mentor junior analysts
+* Implement NLP for notes
+* Host data science workshops
+* Advocate for data governance
+* Integrate wearables data
+* Analyze cost-effectiveness
+* Pursue certification in health informatics
+* AI for diagnosis support
+* Collaborate on trials
+* Reduce data errors
+* Advance to chief data officer
+* Tele-analytics platform
+* Research bias in algorithms
+* Improve query efficiency
+* Personal portfolio on GitHub
+* Community health dashboards

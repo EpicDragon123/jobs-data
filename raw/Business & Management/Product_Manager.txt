@@ -1,0 +1,43 @@
+The Product Manager defines the product vision, gathers requirements, prioritizes features, and works with engineering, design, and marketing to bring products to market successfully.
+Skills:
+- Market and user research
+- Roadmap planning
+- Feature prioritization
+- User story writing
+- Agile product development
+- Competitive analysis
+- Go-to-market strategy
+- Metrics and KPI definition
+- Cross-functional leadership
+- Prototyping and MVP design
+- Pricing and positioning
+- Customer interviews
+- A/B testing
+- Technical feasibility assessment
+- Roadmap communication
+- Stakeholder alignment
+- Product lifecycle management
+- Data analysis for decisions
+- UX/UI collaboration
+- Launch planning and execution
+Projects:
+- Launch MVP in 90 days
+- Increase user retention by 40%
+- Define product strategy for next 3 years
+- Conduct 50 customer discovery interviews
+- Prioritize backlog using RICE scoring
+- Achieve product-market fit milestone
+- Reduce churn through feature improvements
+- Expand product to enterprise segment
+- Localize product for 3 new languages
+- Integrate AI-powered recommendation engine
+- Sunset underperforming features
+- Build self-serve onboarding flow
+- Hit 1 million active users
+- Win industry product award
+- Create internal product wiki
+- Mentor associate product managers
+- Implement OKRs for product team
+- Reduce time-to-value for users
+- Launch beta program with 100 users
+- Secure patent for core innovation

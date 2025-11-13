@@ -1,0 +1,43 @@
+The Fleet Manager maintains vehicles, optimizes routes, ensures compliance, and controls costs for transportation assets.
+Skills:
+- Fleet maintenance
+- Telematics
+- Route optimization
+- Driver safety
+- Fuel management
+- Compliance (DOT)
+- Cost per mile
+- Vehicle specification
+- Leasing strategy
+- Risk management
+- Sustainability
+- Data analytics
+- Vendor management
+- Team leadership
+- Accident investigation
+- KPI tracking
+- Training
+- Budget control
+- Reporting
+- Technology adoption
+Projects:
+- Reduce fleet cost 20%
+- Achieve 99% uptime
+- Implement telematics platform
+- Win fleet safety award
+- Launch EV pilot
+- Reduce accidents 60%
+- Mentor fleet coordinators
+- Achieve zero violations
+- Design replacement cycle
+- Host driver training
+- Reduce idle time 70%
+- Publish fleet policy
+- Earn CFL certification
+- Implement predictive maintenance
+- Optimize route density
+- Design fuel hedging
+- Achieve green fleet status
+- Build cost dashboard
+- Lead RFP for leasing
+- Automate compliance reporting

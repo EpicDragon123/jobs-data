@@ -1,0 +1,45 @@
+Pharmacists dispense medications, counsel patients, manage drug therapy, and ensure safety in community or hospital settings.
+Skills:
+
+* Pharmacology and drug interactions
+* Dispensing accuracy and verification
+* Patient counseling on adherence
+* Inventory management and compounding
+* Immunization administration
+* Medication therapy management (MTM)
+* Regulatory compliance (DEA, FDA)
+* EHR and pharmacy software
+* Clinical pharmacokinetics
+* Antibiotic stewardship
+* Over-the-counter recommendations
+* Research on drug efficacy
+* Team collaboration with prescribers
+* Billing and insurance processing
+* Adverse event reporting
+* Herbal and supplement knowledge
+* Sterile compounding (IVs)
+* Public health initiatives
+* Teaching pharmacy students
+* Crisis management in shortages
+Projects:
+
+* Develop a community opioid reversal program
+* Implement automated dispensing systems
+* Publish on pharmacogenomics applications
+* Lead vaccination clinics during flu season
+* Create a medication adherence app
+* Conduct drug utilization reviews
+* Mentor interns in clinical rotations
+* Optimize formulary for cost savings
+* Design patient education pamphlets
+* Advocate for pharmacist provider status
+* Build a specialty compounding lab
+* Analyze adverse drug reaction data
+* Host webinars on new drug approvals
+* Improve transition of care reconciliations
+* Pursue board certification (BCPS)
+* Collaborate on clinical trials
+* Launch a drive-thru pharmacy service
+* Reduce waste through repackaging
+* Advance to pharmacy director
+* Integrate AI for drug interaction alerts

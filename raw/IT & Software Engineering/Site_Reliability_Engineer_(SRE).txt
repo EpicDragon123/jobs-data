@@ -1,0 +1,43 @@
+The Site Reliability Engineer ensures system reliability, scalability, and performance using software engineering to solve operations problems.
+Skills:
+- SLO/SLI definition
+- Error budgets
+- Incident management
+- On-call engineering
+- Capacity planning
+- Chaos engineering
+- Observability
+- Automation
+- Kubernetes
+- Terraform
+- Python/Go
+- Load testing
+- Postmortem culture
+- Change management
+- Runbook automation
+- Cost optimization
+- Disaster recovery
+- Mentoring
+- SRE principles
+- Collaboration
+Projects:
+- Achieve 99.99% availability
+- Reduce toil by 70%
+- Implement chaos monkey
+- Win SRE excellence award
+- Define golden signals
+- Automate incident response
+- Mentor DevOps team
+- Achieve error budget compliance
+- Design multi-region failover
+- Reduce MTTR 80%
+- Host SRE workshop
+- Implement capacity forecasting
+- Achieve zero outages
+- Publish SRE playbook
+- Design canary analysis
+- Automate certificate renewal
+- Lead game day exercise
+- Achieve cost per request < $0.001
+- Earn staff SRE title
+- Build self-healing systems

@@ -1,0 +1,45 @@
+Medical Researchers design studies, collect data, analyze results, and publish findings to advance medical knowledge.
+Skills:
+
+* Study design and protocol writing
+* IRB and ethics compliance
+* Data collection and management
+* Statistical analysis (R, SPSS)
+* Grant writing and funding
+* Literature review
+* Lab techniques (PCR, ELISA)
+* Clinical trial coordination
+* Manuscript preparation
+* Presentation at conferences
+* Team collaboration
+* Bioinformatics
+* Animal models if applicable
+* Patient recruitment
+* Quality assurance in data
+* Intellectual property
+* Teaching research methods
+* Big data handling
+* AI in research
+* Translational science
+Projects:
+
+* Secure NIH grant for cancer biomarker
+* Publish in Nature on gene therapy
+* Lead multi-center trial
+* Develop new assay technique
+* Mentor post-docs
+* Create research database
+* Host symposium
+* Advocate for open access
+* Build lab from scratch
+* Analyze omics data
+* Pursue tenure track
+* Integrate machine learning
+* Collaborate internationally
+* Reduce bias in studies
+* Advance to PI
+* Tele-research coordination
+* Research ethics committee
+* Improve reproducibility
+* Personal patent filing
+* Community science outreach

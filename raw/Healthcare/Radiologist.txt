@@ -1,0 +1,45 @@
+Radiologists interpret medical images, perform interventional procedures, and consult on diagnostic imaging.
+Skills:
+
+* Image interpretation (X-ray, CT, MRI, US)
+* Interventional radiology techniques
+* Radiation safety and dosimetry
+* PACS and RIS proficiency
+* Contrast agent management
+* Tumor board participation
+* Emergency radiology reads
+* Subspecialty knowledge (neuro, MSK)
+* Research in imaging AI
+* Teaching residents
+* Protocol development
+* Quality assurance in imaging
+* Patient communication on findings
+* Fluoroscopy and angiography
+* Breast imaging (mammography)
+* Nuclear medicine basics
+* Teleradiology platforms
+* Ethical reporting
+* Multidisciplinary consultations
+* Continuous CME
+Projects:
+
+* Implement AI for faster chest X-ray reads
+* Publish on MRI in early cancer detection
+* Develop low-dose CT protocols
+* Lead a teleradiology network
+* Mentor fellows in interventional procedures
+* Create imaging guidelines for trauma
+* Host radiology case conferences
+* Advocate for screening programs
+* Build a 3D printing lab for planning
+* Analyze discrepancy rates
+* Pursue fellowship in neuroradiology
+* Integrate structured reporting
+* Collaborate on clinical trials imaging
+* Reduce report turnaround time
+* Advance to chief of radiology
+* Launch educational YouTube channel
+* Improve patient prep education
+* Research contrast reactions
+* Personal portfolio of complex cases
+* Optimize workflow with voice recognition

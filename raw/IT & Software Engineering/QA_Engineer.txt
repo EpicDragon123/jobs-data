@@ -1,0 +1,43 @@
+The QA Engineer ensures software quality through testing, automation, and process improvement to deliver reliable products.
+Skills:
+- Test automation (Selenium/Cypress)
+- Test planning
+- API testing (Postman)
+- Performance testing
+- Security testing
+- Mobile testing
+- CI/CD integration
+- Bug tracking
+- Test data management
+- Exploratory testing
+- Accessibility testing
+- Load testing
+- Code coverage
+- Risk-based testing
+- Regression strategy
+- Test environment
+- Metrics reporting
+- Collaboration
+- Mentoring
+- Process improvement
+Projects:
+- Achieve 95% automation coverage
+- Reduce escaped defects 90%
+- Implement contract testing
+- Win QA excellence award
+- Design test strategy for microservices
+- Automate E2E tests
+- Mentor QA team
+- Achieve zero critical bugs in prod
+- Implement shift-left testing
+- Reduce test cycle 50%
+- Host testing workshop
+- Design chaos testing
+- Achieve 100% API test coverage
+- Publish QA metrics dashboard
+- Implement BDD framework
+- Lead accessibility audit
+- Achieve performance SLA
+- Earn ISTQB certification
+- Build test data generator
+- Automate visual testing

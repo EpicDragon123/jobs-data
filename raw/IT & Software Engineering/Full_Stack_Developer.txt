@@ -1,0 +1,43 @@
+The Full Stack Developer works across the entire stack to build complete web applications from database to UI with end-to-end ownership.
+Skills:
+- Frontend frameworks
+- Backend languages
+- Database management
+- DevOps basics
+- System architecture
+- API integration
+- Authentication flows
+- Responsive design
+- Performance optimization
+- Security across stack
+- Testing (E2E, unit)
+- CI/CD
+- Cloud deployment
+- Containerization
+- Monitoring stack
+- Agile delivery
+- Code reviews
+- Technical documentation
+- Problem solving
+- Mentoring
+Projects:
+- Launch MVP in 6 weeks
+- Build SaaS product from scratch
+- Achieve 10K MAU in 3 months
+- Win full-stack hackathon
+- Implement SSO across services
+- Reduce TCO by 40%
+- Achieve 100% test coverage
+- Mentor new full-stack hires
+- Design multi-tenant architecture
+- Launch mobile-responsive web app
+- Implement real-time features
+- Achieve SOC 2 Type II
+- Host full-stack brown bag
+- Automate deployment pipeline
+- Design feature toggle system
+- Achieve 99.9% availability
+- Publish case study on tech stack
+- Lead cross-team initiative
+- Achieve 5-star app store rating
+- Earn tech lead promotion
